@@ -80,7 +80,7 @@
 | [精選版 日本国語大辞典](https://www.monokakido.jp/ja/dictionaries/nds/index.html) | 大型国語辞典。约 30 万项、约 30 万用例，重视文献实例和语史 | [Monokakido](https://www.monokakido.jp/ja/dictionaries/nds/index.html) / [MarvNC](https://drive.google.com/file/d/12d4nzMQ4pIEFpU3mFuCovej-T6m8m1do/view) / [FreeMdict](https://forum.freemdict.com) / Shoui（[精選版](https://drive.google.com/file/d/1rGlPAy1p-lT-nmTNUuFL1qWy0QlNU5r_/view)、[第二版](https://drive.google.com/file/d/1LL971HvaLvnjSyfVGsUKAo1LCEUcyfaU/view)） |
 | 実用日本語表現辞典 | 网络用语、新词、惯用表达，强烈推荐 | [MarvNC](https://drive.google.com/file/d/13BH7EG-8iuUfbRwS6M6L9fV7uDykgMsL/view) / Shoui（[标准版](https://drive.google.com/file/d/1vsko6-vDDMDC2zp_BD0o99SHc0WoOR5U/view)、[Extended](https://drive.google.com/file/d/1Szy4XWC6KEa2w7rVyjuJqxXuOfEnsjpr/view)） |
 | Pixiv / PixivLight | 同人、网络流行语、百科词条；PixivLight 更轻 | <https://github.com/MarvNC/pixiv-yomitan/releases> / [MarvNC](https://drive.google.com/file/d/19a6ito4wBVeSzsjHhrcLkVhxNG-T545_/view)（PixivLight） / Shoui（[Pixiv](https://drive.google.com/file/d/1racVrOpG87gYAztFiKOOaYSe9mldF2oX/view)、[PixivLight](https://drive.google.com/file/d/1JxV-_VWphxapk7DPFgn52H--PYfaMS06/view)） |
-| niconico-pixiv Terms | niconico / Pixiv 相关词条 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#japanese-monolingual-dictionaries) |
+| niconico-pixiv Terms | niconico / Pixiv 相关词条 | [MarvNC](https://github.com/MarvNC/yomichan-dictionaries/raw/master/dl/%5BOther%5D%20Nico-Pixiv.zip) |
 | JA Wikipedia | 日语维基百科条目词典 | [MarvNC](https://drive.google.com/file/d/14aNH8TeVDIk_EeW1zh4Os8VN7smK4vPd/view) / [uchagikun](https://drive.google.com/file/d/1H2kRSoDW6Y2h0FqVQxwsjSre_zDo-C0H/view) |
 | JA Wikipedia Proper Nouns | 日语维基专名 | [MarvNC](https://drive.google.com/file/d/1wutXNjnUsmGWh-CFffOONQG6-UoHqMZs/view) |
 | 日本語俗語辞書 / Living Japanese Slang / ネット用語辞典「ネット王子」 | 俗语、口语与网络用语 | MarvNC（[俗語辞書](https://drive.google.com/file/d/13avBBS6xo6lampZsAq7UZO4-_6pV9C6I/view)、[Living Slang](https://drive.google.com/file/d/15Cf_CzA9eQGZ5m2Mn0OxYKbwfym6Gnub/view)、[ネット王子](https://drive.google.com/file/d/1V0LcvwZRZyqzUnI-4l_FYsUECKLmIw_E/view)） / [uchagikun](https://drive.google.com/file/d/1OU5-3A4YD6YsDI5EwZyQudUcG0mSlehU/view)（ネット王子） |
@@ -90,19 +90,18 @@
 | [旺文社 古語辞典 第十一版](https://www.monokakido.jp/ja/dictionaries/okg11/index.html) / [三省堂 全訳読解古語辞典 第五版](https://www.monokakido.jp/ja/dictionaries/skogo/index.html) / [旺文社 全訳古語辞典 第五版](https://www.monokakido.jp/ja/dictionaries/kogo3/index.html) / Weblio 古語辞典 | 古語辞典。高校古文、入试、授课和全译读解用途 | [Monokakido](https://www.monokakido.jp/ja/dictionaries/index.html) / MarvNC（[全訳読解](https://drive.google.com/file/d/1rHrB21WpeYjAGSrJShk1_d_wYera4i77/view)、[旺文社全訳](https://drive.google.com/file/d/1u-w8mtxWSN3iRf2tuXMq5Xift9q1bzyo/view)、[Weblio](https://drive.google.com/file/d/139ACDxOYfIre_paP_UG8QhPuVgjvpnTG/view)） / [Shoui](https://drive.google.com/file/d/1Y1Q9j5JN5NPonVOG9DYfCvB4PREPQAQQ/view)（Weblio） |
 | 故事ことわざの辞典 / 故事・ことわざ・慣用句オンライン | 谚语、典故、惯用句 | MarvNC（[故事ことわざの辞典](https://drive.google.com/file/d/135SOAjh8tjHCPfRzSukU8FSCpuj443TK/view)、[オンライン](https://drive.google.com/file/d/13BcEMvouPRixqiEgnPgUrshxyqvYrXBz/view)） / [uchagikun](https://drive.google.com/file/d/1gKYouAqNmpZvK0TDAMB2NBhDtcwmbyfu/view)（オンライン） / [Shoui](https://drive.google.com/file/d/19yQvcspfBe4flZBmCr8nDOoOkKYPNS4h/view)（オンライン） |
 | 新明解四字熟語辞典 / 学研四字熟語辞典 / 漢検四字熟語辞典 / 四字熟語データバンク / 四字熟語の百科事典 / 福島みんなの四字熟語・故事成語 | 四字熟语、故事成语 | MarvNC（[新明解](https://drive.google.com/file/d/12j3w15hTwdMrdLn8Ozhjlix5IhNYIkfq/view)、[学研](https://drive.google.com/file/d/12rPBQKFo0SRiCjPw8YvOibCp4JuQMrkP/view)、[百科事典](https://drive.google.com/file/d/15Z2yW4E5cI7MBht3uBVtrue-bH0wdtGh/view)、[辞典オンライン](https://drive.google.com/file/d/12fU_6JXxRfPStpcGRE5oS4Wu_GK2WtUG/view)） / uchagikun（[データバンク](https://drive.google.com/file/d/1ZiAQNwPYuZmyJxdTNs4Podlf4mQ4O658/view)、[福島](https://drive.google.com/file/d/19D-5YmIC_RJV6XEnMGVr5wEyQ-5fr7UN/view)、[百科事典](https://drive.google.com/file/d/1VTb-U1pwbHPxyxUTT55Ko4a-TuGXyzmX/view)） / Discord / [FreeMdict](https://forum.freemdict.com) |
-| 使い方の分かる 類語例解辞典 | 用法/近义词辨析，MarvNC 推荐给初学者 | [MarvNC](https://drive.google.com/file/d/15IjlE0IZMEPUlZJt_aCZJI9dnb0m0X3f/view) / [Shoui](https://drive.google.com/file/d/1fVeyyYButz0W85UUVowAzff6kRm3Pebm/view) / [uchagikun](https://drive.google.com/file/d/18vDX4xPmaWNNiTBXPWSpQ3E9nWibgyZd/view) |
+| 使い方の分かる 類語例解辞典 | 用法/近义词辨析，MarvNC 推荐给初学者；即 goo 辞書的类语辞典（Goo Thesaurus） | [MarvNC](https://drive.google.com/file/d/15IjlE0IZMEPUlZJt_aCZJI9dnb0m0X3f/view) / [Shoui](https://drive.google.com/file/d/1fVeyyYButz0W85UUVowAzff6kRm3Pebm/view) / [uchagikun](https://drive.google.com/file/d/18vDX4xPmaWNNiTBXPWSpQ3E9nWibgyZd/view) |
 | [角川類語新辞典](https://www.monokakido.jp/ja/dictionaries/ruigo/index.html) | 類語辞典。用于近义词辨析和文章表达 | [Monokakido](https://www.monokakido.jp/ja/dictionaries/ruigo/index.html) |
 | [日本語シソーラス 類語検索辞典](https://www.monokakido.jp/ja/dictionaries/the2/index.html) | 類語検索辞典。约 33 万语句，适合“找词” | [Monokakido](https://www.monokakido.jp/ja/dictionaries/the2/index.html) |
 | [品格語辞典](https://www.monokakido.jp/ja/dictionaries/hinkaku/index.html) / [無礼語辞典](https://www.monokakido.jp/ja/dictionaries/bureigo/index.html) / [絶賛語辞典](https://www.monokakido.jp/ja/dictionaries/zessango/index.html) | 言いかえ与表达辅助；分别面向得体表达、失礼表达提醒和赞美表达 | [Monokakido](https://www.monokakido.jp/ja/dictionaries/index.html) |
 | [研究社 日本語コロケーション辞典](https://www.monokakido.jp/ja/dictionaries/kjcl/index.html) | 日语搭配词典，查自然共起和惯用组合 | [Monokakido](https://www.monokakido.jp/ja/dictionaries/kjcl/index.html) |
 | [使える！ 用字用語辞典 第2版](https://www.monokakido.jp/ja/dictionaries/youjiyougo2/index.html) | 用字用语词典，面向媒体写作和标准表记 | [Monokakido](https://www.monokakido.jp/ja/dictionaries/youjiyougo2/index.html) |
 | [合本俳句歳時記 第五版](https://www.monokakido.jp/ja/dictionaries/ghs5/index.html) | 俳句歳時記，查季语和例句 | [Monokakido](https://www.monokakido.jp/ja/dictionaries/ghs5/index.html) |
-| Goo Thesaurus / Goo Dialect Dictionary | 类语与方言 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#japanese-monolingual-dictionaries) |
-| 全国方言辞典 / Weblio大阪弁 | 方言 | [MarvNC](https://drive.google.com/file/d/12uesH655LV_iEmIG9bqfOI49GHu34wZs/view)（全国方言） / [Shoui](https://drive.google.com/file/d/1K8FTlJ8c-sNtTpk6RDiW0VRp5_vZnk6j/view)（全国方言） / [uchagikun](https://drive.google.com/file/d/1iW72b8mMAtRxXfdg7GZMYd9mvE5r-owG/view)（大阪弁） |
+| 全国方言辞典 / Weblio大阪弁 | 方言；全国方言辞典即 goo 辞書的方言辞典 | [MarvNC](https://drive.google.com/file/d/12uesH655LV_iEmIG9bqfOI49GHu34wZs/view)（全国方言） / [Shoui](https://drive.google.com/file/d/1K8FTlJ8c-sNtTpk6RDiW0VRp5_vZnk6j/view)（全国方言） / [uchagikun](https://drive.google.com/file/d/1iW72b8mMAtRxXfdg7GZMYd9mvE5r-owG/view)（大阪弁） |
 | 新語時事用語辞典 | 新词、时事词 | [MarvNC](https://drive.google.com/file/d/12q6AMfnIfo_j7Tl_9XhwXsGI0Ok9FTug/view) / [Shoui](https://drive.google.com/file/d/1Jn91S3vtJFz1eQkVTHGhPttGiszhYMaP/view) |
 | IMIDASの日本語辞典 | 时事/现代词语资料 | [uchagikun](https://drive.google.com/file/d/1nceThhVI3ownVLjJkRG4smQ2qhWz455p/view) |
 | コトバの意味辞典 / gimon-sukkiri.jp | 轻量解释类网站资料 | uchagikun（[コトバの意味](https://drive.google.com/file/d/139MmIcved5-zOkv4zfmSpBwW_wjfTvu1/view)、[gimon-sukkiri](https://drive.google.com/file/d/1loRy0cBb2RCM1C2D0HGD3EuZRctFXI4R/view)） |
-| Kanjipedia 同訓異義 | 同训异义辨析 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#japanese-monolingual-dictionaries) |
+| Kanjipedia 同訓異義 | 同训异义辨析 | [MarvNC](https://www.mediafire.com/file/ltnvo3f5ipmr289/%E6%BC%A2%E5%AD%97%E3%83%9A%E3%83%87%E3%82%A3%E3%82%A2%E5%90%8C%E8%A8%93%E7%95%B0%E7%BE%A9.zip/file) |
 | Gogen Yurai | 语源资料 | [MarvNC](https://drive.google.com/file/d/12e6z5ydWDadYiXkqJqufft6ov6-T3TK6/view) / [Shoui](https://drive.google.com/file/d/1Ybqd3is9ol75dioaldVI93-p0puX9bY0/view) |
 | 複合語起源 / 違い・語源辞典オンライン | 复合词起源、差异与语源资料 | [MarvNC](https://drive.google.com/file/d/13IFpjR80_ifYWWglNaqQ9i7Y7YiHCsXo/view)（複合語起源） / uchagikun（[違い・語源](https://drive.google.com/file/d/1O4d47oNSiPkdFTkLzDfwmGtqMBBPLRYX/view)、[複合語起源](https://drive.google.com/file/d/1zln0XGuyzXfAHIxb8nAfnA7imL85Bu7R/view)） / [Shoui](https://drive.google.com/file/d/1SqAIcrtOX3lqbXDm9LZs2i426y_IYrcF/view)（複合語起源） |
 | 対義語辞典オンライン / 類語辞典オンライン / 数え方辞典オンライン | 反义词、近义词、计数方式 | MarvNC（[対義語](https://drive.google.com/file/d/15O0xQ4IqkX02FVf9y8FjAZlxdj-szRDH/view)、[類語](https://drive.google.com/file/d/14lStH2mXL6QHohdZvie9rBM5T-V2BTSd/view)、[数え方](https://drive.google.com/file/d/14shkemwXLV29qW37rGPMvmeCgtLrtWe8/view)） |
@@ -119,7 +118,7 @@
 
 | 词典 | 说明 | 获取 |
 |---|---|---|
-| DoJG / 日本語文法辞典全集 | 经典日语语法词典。网站 rip 版可能缺图，MDX / Monokakido 来源可能更完整 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#grammar-dictionaries) / [FreeMdict](https://forum.freemdict.com) / [Shoui](https://drive.google.com/file/d/1DRFhsmAr6wVs1SG9MRNvgkEvs6Yrpgig/view) |
+| DoJG / 日本語文法辞典全集 | 经典日语语法词典。网站 rip 版可能缺图，MDX / Monokakido 来源可能更完整 | [aiko-tanaka](https://github.com/aiko-tanaka/Grammar-Dictionaries) / [FreeMdict](https://forum.freemdict.com) / [Shoui](https://drive.google.com/file/d/1DRFhsmAr6wVs1SG9MRNvgkEvs6Yrpgig/view) |
 | dojg-consolidated-v1_01 | MarvNC starter pack 推荐语法词典 | [MarvNC](https://drive.google.com/file/d/13p-VS0T15WE8_2OAurkU6khKdF6lNvMw/view) |
 | 日本語文型辞典 | Antimony 制作的 jp-only 文型词典；日本語文型辞典（英語版）は日本語教育向け | <https://github.com/HuangAntimony/Nihongo-Bunkei-Jiten> / [Monokakido](https://www.monokakido.jp/ja/dictionaries/index.html) |
 | [日本語文法辞典（基本編）改訂第2版](https://www.monokakido.jp/ja/dictionaries/jgdb/index.html) / [日本語文法辞典（上級編）](https://www.monokakido.jp/ja/dictionaries/jgda/index.html) | 日本语学习文法书；基本編讲初级文法，上級編讲高级文法 | [Monokakido](https://www.monokakido.jp/ja/dictionaries/index.html) / [Shoui](https://drive.google.com/file/d/1DRFhsmAr6wVs1SG9MRNvgkEvs6Yrpgig/view) |
@@ -163,14 +162,14 @@
 | Aozora Bunko Jukugo Frequency | 青空文库熟语词频 | [MarvNC](https://drive.google.com/file/d/13oU6zd7F8meQfixYZ_41AmPDMKZ2iBAr/view) / [Shoui](https://drive.google.com/file/d/1uIaBp9wkw6W3VLREyeH0xl0vMsmEP7B2/view) |
 | Monodicts 206k | 单语词典覆盖/词频资料 | [Shoui](https://drive.google.com/file/d/1Yq09SuitwyOm-Upe7a8u6JNCrYd92IVX/view) |
 | TMW Discord Ranks | TheMoeWay Discord 排名资料 | [Shoui](https://drive.google.com/file/d/1dd4jIg_9g82FyJQ9BnhWBZcXYJekfdNG/view) |
-| jpDicts Frequencies | 从多部词典抽出的词频/覆盖资料 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#term-frequency) |
+| jpDicts Frequencies | 从多部词典抽出的词频/覆盖资料 | [MarvNC](https://files.catbox.moe/1nip86.zip) |
 | YouTube Frequency Dictionaries | 按频道类别分组，如 News、Gaming、Education、Comedy 等 | [MarvNC](https://drive.google.com/file/d/13Xpvunopm0FRZtte-ZflIoqApxyNSDpF/view) / [Shoui](https://drive.google.com/file/d/1fxeJ5jBgUNkJ59jsWjMiEamCcjHHJFDE/view) |
-| Corpus of Everyday Japanese Conversation | 日常会话语料 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#term-frequency) |
-| Corpus of Spontaneous Japanese | 自发话语语料 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#term-frequency) |
-| NINJAL Web Japanese Corpus | 国研网页语料 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#term-frequency) |
+| Corpus of Everyday Japanese Conversation | 日常会话语料 | [MarvNC](https://github.com/forsakeninfinity/CEJC_yomichan_freq_dict) |
+| Corpus of Spontaneous Japanese | 自发话语语料 | [MarvNC](https://github.com/Maltesaa/CSJ_and_NWJC_yomitan_freq_dict) |
+| NINJAL Web Japanese Corpus | 国研网页语料 | [MarvNC](https://github.com/Maltesaa/CSJ_and_NWJC_yomitan_freq_dict) |
 | Shoui Misc Frequency | Anime & J-drama、Narou、Novels、VN v2、Wikipedia v2 等 | Shoui（[Anime & J-drama](https://drive.google.com/file/d/1Zw5n-ThkHbUh_dt02TN2Rg2lF8kXjBNW/view)、[Narou](https://drive.google.com/file/d/1dg2ZpecHgnUukHewyE5jtQkQnONCLl_Q/view)、[Novels](https://drive.google.com/file/d/1aCV0hPUA7F7-xCzNrvUAPc9maEptp-0W/view)、[VN v2](https://drive.google.com/file/d/11W4fm7FIG6iexst_sIKeejv2F66i21EJ/view)、[Wikipedia v2](https://drive.google.com/file/d/1r-bkmkB_e7xwyqaQulnmXCJBt_D7Dm_p/view)） |
-| OhTalkWho Frequency | Netflix、Top 100 Shonen、Novel 5k、Visual Novels、JLPT tags 等 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#term-frequency) |
-| Anacreon Frequency | VN、Narou、BCCWJ2 等 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#term-frequency) |
+| OhTalkWho Frequency | Netflix、Top 100 Shonen、Novel 5k、Visual Novels、JLPT tags 等 | [MarvNC](https://docs.google.com/document/d/1IUWkvBxhoazBSTyRbdyRVk7hfKE51yorE86DCRNQVuw/edit) |
+| Anacreon Frequency | VN、Narou、BCCWJ2 等 | [MarvNC](https://anacreondjt.gitlab.io/docs/freq/) |
 | Leipzig Corpora | 多语言新闻/网页语料词频 | <https://github.com/StefanVukovic99/leipzig-to-yomitan> |
 
 ### Kanji / 字形 / 汉字信息
@@ -216,14 +215,14 @@
 
 | 词典 | 类型 | 说明 | 获取 |
 |---|---|---|---|
-| OALD（Seth 版） | 英英 | 牛津高阶，Seth 制作；解压后按说明使用 | [MarvNC English-English](https://github.com/MarvNC/yomitan-dictionaries#english-english) |
+| OALD（Seth 版） | 英英 | 牛津高阶，Seth 制作；解压后按说明使用 | [MarvNC](https://github.com/MarvNC/yomichan-dictionaries/files/14957647/oald-release-yomitan.zip) |
 | OALD10 | 英英 / 英汉 | 牛津高阶第 10 版转换脚本，需自备原词典 | <https://github.com/shoujocyber/OALD10-Yomitan-Converter> |
 | LDOCE5++ | 英英 / 英汉 | 朗文当代第 5 版增强版转换 | <https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan> |
 | Umbrella 英英合集 | 英英 / 词频 | Macmillan、New Oxford American、Cambridge、Longman、Wordset 及 FLT 词频 | [MarvNC Google Drive](https://drive.google.com/drive/folders/1APj14ap2yMv0WZvSCEGJq9jfMUpZy6Ao) |
 | Kaikki / Wiktionary English | 英英 / 英汉 | wty 原版，覆盖词形、词源、派生和多义项；噪声跳转较多，可改用上面的清理版 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
-| ejdict | EN-JA | 轻量 EN-JA 开源词典 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#english-english) / 社区转换 |
-| Apple EN-JA / EN-PT / EN-RU | 双语 | Apple Dictionary 来源转换，双语方向按文件名区分 | Discord / [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#english-english) / 社区转换 |
-| 其他英语词频 | 词频 | COCA、CC100、Leipzig 等英文语料 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#english-english) / [Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries) / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) |
+| ejdict | EN-JA | 轻量 EN-JA 开源词典 | 社区转换 |
+| Apple EN-JA / EN-PT / EN-RU | 双语 | Apple Dictionary 来源转换，双语方向按文件名区分 | Discord / [MarvNC](https://drive.proton.me/urls/XZRWCKDM54#Bnq28tvMixEm) / 社区转换 |
+| 其他英语词频 | 词频 | COCA、CC100、Leipzig 等英文语料 | Umbrella（[FLT](https://drive.google.com/file/d/1hpeA4Q-XKC6gcr_ovtMTlLn4ZjMbWVj3/view)、[yzk](https://drive.google.com/file/d/1ZStlY35mi3hq9yd-iS2WFLeXGbRo5A8W/view)） / MarvNC（[OpenSubtitles](https://drive.proton.me/urls/X00PZRWG0R#O4eczudoY4Rn)） / [Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries) / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) |
 
 ### 英和 / 物书堂
 
@@ -267,12 +266,12 @@
 |---|---|---|
 | kty-ko-en / kty-ko-zh | Wiktionary 转换 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
 | Lyroxide 韩语词典 | 韩语多方向词典 | <https://github.com/Lyroxide/yomitan-ko-dic> |
-| OPENDICT | 韩语单语 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#korean) |
-| STDICT / 표준국어대사전 | 韩语单语 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#korean) |
-| KRDICT / 한국어기초사전 | 单语/双语基础韩语词典 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#korean) / Shoui（[KO-KO](https://drive.google.com/file/d/1LTP_p0s6z4qxlLk6tfKMkYvJn4E9aZbe/view)、[KO-EN](https://drive.google.com/file/d/1M-opD4HupRENzO_sbTJPsBnqAwV8jRAE/view)） |
-| Hanja Dictionary | 韩语汉字词典 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#korean) |
-| Conjugation Dictionary | 韩语活用词典 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#korean) |
-| CC100 Korean | 韩语词频 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#korean) / [Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries) |
+| OPENDICT | 韩语单语 | [MarvNC](https://github.com/Lyroxide/yomitan-ko-dic/releases) |
+| STDICT / 표준국어대사전 | 韩语单语 | [MarvNC](https://github.com/Lyroxide/yomitan-ko-dic/releases) |
+| KRDICT / 한국어기초사전 | 单语/双语基础韩语词典 | MarvNC（[Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases)、[jarjumarvin](https://github.com/jarjumarvin/yomichan_krdict)） / Shoui（[KO-KO](https://drive.google.com/file/d/1LTP_p0s6z4qxlLk6tfKMkYvJn4E9aZbe/view)、[KO-EN](https://drive.google.com/file/d/1M-opD4HupRENzO_sbTJPsBnqAwV8jRAE/view)） |
+| Hanja Dictionary | 韩语汉字词典 | MarvNC（[jarjumarvin](https://github.com/jarjumarvin/yomichan_krdict)、[peldas](https://github.com/peldas/yomitan-dicts#korean-english)） |
+| Conjugation Dictionary | 韩语活用词典 | [MarvNC](https://github.com/jarjumarvin/yomichan_krdict) |
+| CC100 Korean | 韩语词频 | [MarvNC](https://github.com/Lyroxide/yomitan-ko-dic/releases) / [Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries) |
 | JP-KR / KR-JP | 社区从 FreeMdict 等来源转换 | [FreeMdict](https://forum.freemdict.com) / Discord / Shoui（[KRDICT KR-JP](https://drive.google.com/file/d/1SHha65hWxuKnOIkA8iCQyZf9Ty2-ngJu/view)、[NAVER KR-JP](https://drive.google.com/file/d/1WPv__l--9_0_byqbE211ZRWcIpHvOVlA/view)） |
 | [小学館 韓日・日韓辞典（改訂版）](https://www.monokakido.jp/ja/dictionaries/skj2/index.html) | 韩日・日韩辞典，《朝鮮語辞典》改订新版 | [Monokakido](https://www.monokakido.jp/ja/dictionaries/skj2/index.html) |
 
@@ -309,27 +308,27 @@
 
 | 语言 | 词典 | 获取 |
 |---|---|---|
-| 德语 | Wadoku Jiten / Wadoku Daijiten、Duden、PONS、kty-de-en、kty-de-de、JMdict German | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#japanese-german) / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [jmdict-yomitan](https://github.com/yomidevs/jmdict-yomitan) / Shoui（[Wadoku 和独大辞典](https://drive.google.com/file/d/1DIFD5bd_ZGURvmq5ZfVluJH6U6gUahOx/view)、[和独辞典](https://drive.google.com/file/d/1H8O_lpUCTvofC_1ISAmYkVE6fpj4CPcq/view)） |
-| 西班牙语 | kty-es-en、kty-es-es、DLE/RAE、Oxford Spanish-English、Spanish-English、JMdict Spanish、Spanish Wiktionary Freq、OpenSubs ES Freq | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#other) / <https://github.com/jamesmaa/spanish-wikitionary-freq-dict> |
-| 法语 | kty-fr-en、fr-fr、ポケットプログレッシブ仏和・和仏辞典 第3版、和仏辞典オフライン、JP-FR Kotobank/FreeMdict 转换 | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#french-japanese) / uchagikun（[ポケットプログレッシブ](https://drive.google.com/file/d/1Vp1a0p3v2M-xH5McYspIQ3p9zWT9ENwp/view)、[和仏辞典オフライン](https://drive.google.com/file/d/1tt7Rawd_4MVkUeyWFurtBCbslp3tppqz/view)） / [FreeMdict](https://forum.freemdict.com) |
-| 葡萄牙语 | kty-pt-en、Priberam、Vicon、OpenSubs PT Freq、現代日葡辞典、プログレッシブ ポルトガル語辞典 | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#japanese-portuguese) / [FreeMdict](https://forum.freemdict.com) / [Shoui](https://drive.google.com/file/d/1XZEm77qIpWYAHmhYLCv1IZpBWMGGCY_s/view)（現代日葡辞典） |
+| 德语 | Wadoku Jiten / Wadoku Daijiten、Duden、PONS、kty-de-en、kty-de-de、JMdict German | MarvNC（[和独辞典](https://mega.nz/file/XV5iDYBK#bzfCYOyrPS_c0BgvyFA2ISKpuYg5Iv9ACfKg6pfZCaU)、[和独大辞典](https://drive.google.com/file/d/1DIFD5bd_ZGURvmq5ZfVluJH6U6gUahOx/view)、[Duden・PONS](https://drive.proton.me/urls/15W1X5MVRW#4IxSXZfT8fmN)） / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [jmdict-yomitan](https://github.com/yomidevs/jmdict-yomitan) / Shoui（[Wadoku 和独大辞典](https://drive.google.com/file/d/1DIFD5bd_ZGURvmq5ZfVluJH6U6gUahOx/view)、[和独辞典](https://drive.google.com/file/d/1H8O_lpUCTvofC_1ISAmYkVE6fpj4CPcq/view)） |
+| 西班牙语 | kty-es-en、kty-es-es、DLE/RAE、Oxford Spanish-English、Spanish-English、JMdict Spanish、Spanish Wiktionary Freq、OpenSubs ES Freq | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / MarvNC（[RAE・Oxford 等](https://drive.proton.me/urls/15W1X5MVRW#4IxSXZfT8fmN)、[OpenSubs 词频](https://drive.proton.me/urls/X00PZRWG0R#O4eczudoY4Rn)） / <https://github.com/jamesmaa/spanish-wikitionary-freq-dict> |
+| 法语 | kty-fr-en、fr-fr、ポケットプログレッシブ仏和・和仏辞典 第3版、和仏辞典オフライン、JP-FR Kotobank/FreeMdict 转换 | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / uchagikun（[ポケットプログレッシブ](https://drive.google.com/file/d/1Vp1a0p3v2M-xH5McYspIQ3p9zWT9ENwp/view)、[和仏辞典オフライン](https://drive.google.com/file/d/1tt7Rawd_4MVkUeyWFurtBCbslp3tppqz/view)） / [FreeMdict](https://forum.freemdict.com) |
+| 葡萄牙语 | kty-pt-en、Priberam、Vicon、OpenSubs PT Freq、現代日葡辞典、プログレッシブ ポルトガル語辞典 | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / MarvNC（[現代日葡辞典](https://github.com/user-attachments/files/17180970/default.zip)、[プログレッシブ](https://github.com/user-attachments/files/17180971/default.zip)、[Priberam](https://drive.proton.me/urls/15W1X5MVRW#4IxSXZfT8fmN)、[Vicon](https://drive.proton.me/urls/3RY82EBQ2M#s7QNTK6lZKtZ)、[OpenSubs 词频](https://drive.proton.me/urls/X00PZRWG0R#O4eczudoY4Rn)） / [FreeMdict](https://forum.freemdict.com) / [Shoui](https://drive.google.com/file/d/1XZEm77qIpWYAHmhYLCv1IZpBWMGGCY_s/view)（現代日葡辞典） |
 | 意大利语 | kty-it、JP-IT Kotobank 转换 | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / Discord |
-| 俄语 | OpenRussian、研究社露和辞典、kty-en-ru、kty-ru-ru、Apple EN-RU、JMdict Russian | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#russian) / [Shoui](https://drive.google.com/file/d/1Ly56xU24WfgsVutf1UMFlX3XvgWjwu2f/view)（研究社露和辞典） / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [jmdict-yomitan](https://github.com/yomidevs/jmdict-yomitan) |
+| 俄语 | OpenRussian、研究社露和辞典、kty-en-ru、kty-ru-ru、Apple EN-RU、JMdict Russian | MarvNC（[OpenRussian](https://github.com/ImenaOphelia/openrussian-to-yomitan)、[Apple EN-RU](https://drive.proton.me/urls/XZRWCKDM54#Bnq28tvMixEm)） / [Shoui](https://drive.google.com/file/d/1Ly56xU24WfgsVutf1UMFlX3XvgWjwu2f/view)（研究社露和辞典） / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [jmdict-yomitan](https://github.com/yomidevs/jmdict-yomitan) |
 | 瑞典语 | kty-sv-en、JMdict Swedish | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [jmdict-yomitan](https://github.com/yomidevs/jmdict-yomitan) |
 | 荷兰语 | kty-nl、JMdict Dutch | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [jmdict-yomitan](https://github.com/yomidevs/jmdict-yomitan) |
 | 芬兰语 | wty 支持 Finnish 作为源语言 | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) |
-| 波兰语 / 希腊语 / 土耳其语 / 罗马尼亚语等 | wty 多语言；Migaku 转换中也有 Dexonline、PONS 等 | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#other) |
+| 波兰语 / 希腊语 / 土耳其语 / 罗马尼亚语等 | wty 多语言；Migaku 转换中也有 Dexonline、PONS 等 | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [MarvNC](https://drive.proton.me/urls/15W1X5MVRW#4IxSXZfT8fmN)（Migaku 转换） |
 
 ### 亚洲 / 中东 / 其他
 
 | 语言 | 词典 | 获取 |
 |---|---|---|
-| 阿拉伯语 | kty-ar-en；Egyptian/Gulf/MSA/Levantine 等 wty 源语言；深辞海 日本語アラビア語大辞典；Various Language Dictionaries to Arabic | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#arabic) / [Shoui](https://drive.google.com/file/d/1GmyTBNknfaM7H4aPafLsphCZYEvCWq50/view)（深辞海） |
-| 波斯语 | kty-fa-en、Babylon Farsi、Dehkhoda/Moein | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#other) / Google Drive |
-| 泰语 | kty-th-en、Thai-Thai、Thai-English、JTDIC Thai-Japanese、Mandarin-Thai、Lexitron | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#thai) / Discord |
+| 阿拉伯语 | kty-ar-en；Egyptian/Gulf/MSA/Levantine 等 wty 源语言；深辞海 日本語アラビア語大辞典；Various Language Dictionaries to Arabic | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [MarvNC](https://drive.google.com/drive/folders/1xe0wTHq9BI08lQdouOBLUrKML1abemB5)（各语言→阿拉伯语） / [Shoui](https://drive.google.com/file/d/1GmyTBNknfaM7H4aPafLsphCZYEvCWq50/view)（深辞海） |
+| 波斯语 | kty-fa-en、Babylon Farsi、Dehkhoda/Moein | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / Google Drive |
+| 泰语 | kty-th-en、Thai-Thai、Thai-English、JTDIC Thai-Japanese、Mandarin-Thai、Lexitron | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [MarvNC](https://drive.proton.me/urls/E4AW4RQY1C#1vVfvTgN5kBi) / Discord |
 | 越南语 | kty-vi-en、stardict-vi、star_nhatviet、JaViDic | <https://github.com/dynamotn/stardict-vi> / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / Discord |
-| 老挝语 | Lao-Lao、Lao-English | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#lao) |
-| 印尼语 | Indonesian-English；wty 支持 Indonesian | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#indonesian-english) / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) |
-| 蒙古语 | Japanese-Mongolian 日・モ辞典、有无例句两个版本 | [MarvNC](https://github.com/MarvNC/yomitan-dictionaries#other) |
+| 老挝语 | Lao-Lao、Lao-English | [MarvNC](https://drive.proton.me/urls/MN8VFEQPEM#bRKnaefged8i) |
+| 印尼语 | Indonesian-English；wty 支持 Indonesian | [MarvNC](https://github.com/Kamata954/indonesian-yomichan-dictionary) / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) |
+| 蒙古语 | Japanese-Mongolian 日・モ辞典、有无例句两个版本 | [MarvNC](https://github.com/MarvNC/yomichan-dictionaries/raw/master/dl/%5BJP-Mongolian%5D%20Japanese-Mongolian%20%E6%97%A5%E3%83%BB%E3%83%A2%E8%BE%9E%E5%85%B8.zip) |
 
 ---
