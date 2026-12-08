@@ -28,22 +28,32 @@
 
 ## 日语词典
 
-### 推荐组合（初学者）
+### 推荐组合（中文母语者）
 
-按 MarvNC 的最小推荐整理，打包好的 Starter Pack 见 [MarvNC 字典目录](https://drive.google.com/drive/folders/1LXMIOoaWASIntlx1w08njNU005lS5lez)。条件允许的话，MarvNC 本人的建议是全部都装。
+在 MarvNC 最小推荐的基础上，把双语部分换成中文释义优先。MarvNC 整理好的 Starter Pack（双语部分是日英）见 [MarvNC 字典目录](https://drive.google.com/drive/folders/1LXMIOoaWASIntlx1w08njNU005lS5lez)，条件允许的话他建议全部都装。
 
 | 用途 | 词典 |
 |---|---|
-| 双语 | Jitendex、研究社 新和英大辞典 |
+| 中文释义 | Jitendex 中文版、wty-ja-zh（见下方「JP-ZH / 日中」） |
+| 英文释义（兜底） | Jitendex、研究社 新和英大辞典；中文版是机器翻译后校订的，拿不准时对照英文原版 |
 | 专名 | JMnedict |
 | 语法 | dojg-consolidated-v1_01 |
 | 词频 | JPDB v2.2 Kana Display Only、Jiten Freq、CC100、BCCWJ |
-| 单语（补覆盖） | 小学館 例解学習国語辞典 第十二版、大辞泉 第二版、実用日本語表現辞典、PixivLight |
+| 单语 | 小学館 例解学習国語辞典 第十二版、大辞泉 第二版、実用日本語表現辞典、PixivLight；中文母语者有汉字基础，可以较早开始看国语辞典 |
 | 辨析 | 使い方の分かる 類語例解辞典、漢検漢字辞典 第二版 |
 | 汉字 | KANJIDIC English、JPDB Kanji |
 | 声调 | NHK 2016 |
 
-### JP-EN / 双语
+### JP-ZH / 日中
+
+| 词典 | 说明 | 获取 |
+|---|---|---|
+| Jitendex 中文版 | Jitendex 的非官方简体中文版，约 21 万个词条，覆盖与 Jitendex 相同；中文释义由模型翻译、再经模型校订，没有全部人工核验，个别释义需对照英文原版 | <https://github.com/greyindex/jitendex-yomitan-zh/releases/latest> |
+| wty-ja-zh | 中文维基词典的日语词条，开源，体量小、覆盖有限，适合作补充 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/>（源语言 Japanese、目标语言 Chinese） |
+| 小学館 中日・日中辞典 第3版 | 本格日中・中日辞典，正版仅在物书堂；社区转换版只有中→日方向（`[ZH-JA] 小学館中日辞典 第3版`） | Monokakido / MarvNC |
+| 日汉 MDX 词典 | FreeMdict 论坛有大量日汉、日汉双解 MDX 词典，Yomitan 不能直接导入，可在支持 MDX 的查词工具里用 | <https://forum.freemdict.com> |
+
+### JP-EN / 日英
 
 | 词典 | 说明 | 获取 |
 |---|---|---|
