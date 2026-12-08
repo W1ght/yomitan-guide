@@ -12,12 +12,12 @@
 | MarvNC 字典 Google Drive | MarvNC 当前日语词典实物目录 | <https://drive.google.com/drive/folders/1xURpMJN7HTtSLuVs9ZtIbE7MDRCdoU29> |
 | Shoui 词典库 | MarvNC 推荐的旧版、替代版和社区词典入口 | <https://drive.google.com/drive/folders/1tTdLppnqMfVC5otPlX_cs4ixlIgjv_lH> |
 | uchagikun 词典库 | 图片词典、百科/表现类、覆盖补充词典 | <https://drive.google.com/drive/folders/1CPPAgKzz_PDEb7JUPHGioONTEQg0aCHW> |
-| 基于物书堂数据制作的词典库 | 物书堂数据转换库，内含可导入 Yomitan 的词典目录 | <https://drive.proton.me/urls/GH0GV6DMEC#RP55zc2DL8vD> |
+| 基于物书堂数据制作的词典库（Caoimhe） | Caoimhe 的物书堂数据转换库，内含可导入 Yomitan 的词典目录；下文「Caoimhe」「Proton」均指此库 | <https://drive.proton.me/urls/GH0GV6DMEC#RP55zc2DL8vD> |
 | Shoui 资源页 | 文字版资源入口 | <https://learnjapanese.moe/resources/#dictionaries> |
 | Kuuuube Yomitan Dictionaries | JPDB、BCCWJ、H Frequency、JMdict Frequency 等词频 | <https://github.com/Kuuuube/yomitan-dictionaries> |
 | Jitendex | 推荐的免费 JP-EN 词典，基于 JMdict 等资料 | <https://jitendex.org> |
 | JMdict / JMnedict / KANJIDIC for Yomitan | JMdict 多语言、专名词典、汉字词典，每日构建 | <https://github.com/yomidevs/jmdict-yomitan> |
-| Wiktionary to Yomitan / wty | 从 Kaikki/Wiktionary 自动转换多语言词典 | <https://github.com/yomidevs/kaikki-to-yomitan> |
+| Wiktionary to Yomitan / wty | 从 Kaikki/Wiktionary 自动转换多语言词典（原 kaikki-to-yomitan） | <https://github.com/yomidevs/wiktionary-to-yomitan> |
 | wty 下载页 | 多语言 Wiktionary 词典下载入口 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
 | FreeMdict 论坛 | 词库资源与讨论 | <https://forum.freemdict.com> |
 | FreeMdict 云盘 | 词库资源 | <https://cloud.freemdict.com/index.php/s/pgKcDcbSDTCzXCs> |
@@ -27,6 +27,21 @@
 ---
 
 ## 日语词典
+
+### 推荐组合（初学者）
+
+按 MarvNC 的最小推荐整理，打包好的 Starter Pack 见 [MarvNC 字典目录](https://drive.google.com/drive/folders/1LXMIOoaWASIntlx1w08njNU005lS5lez)。条件允许的话，MarvNC 本人的建议是全部都装。
+
+| 用途 | 词典 |
+|---|---|
+| 双语 | Jitendex、研究社 新和英大辞典 |
+| 专名 | JMnedict |
+| 语法 | dojg-consolidated-v1_01 |
+| 词频 | JPDB v2.2 Kana Display Only、Jiten Freq、CC100、BCCWJ |
+| 单语（补覆盖） | 小学館 例解学習国語辞典 第十二版、大辞泉 第二版、実用日本語表現辞典、PixivLight |
+| 辨析 | 使い方の分かる 類語例解辞典、漢検漢字辞典 第二版 |
+| 汉字 | KANJIDIC English、JPDB Kanji |
+| 声调 | NHK 2016 |
 
 ### JP-EN / 双语
 
@@ -148,8 +163,8 @@
 | BCCWJ SUW LUW Combined | Kuuuube 组合版，节省弹窗空间 | <https://github.com/Kuuuube/yomitan-dictionaries> |
 | H Frequency | 13,000 个语音作品脚本语料，成人向作品偏置，小语料 | <https://github.com/Kuuuube/yomitan-dictionaries> |
 | JMdict Frequency | 基于 JMdict news tags，Kuuuube 明确不推荐，仅作参考 | <https://github.com/Kuuuube/yomitan-dictionaries> |
-| Jiten Freq | jiten.moe 词频，覆盖大 | <https://jiten.moe/other> |
-| Jiten Anime | Shoui 库中可见的动画向 Jiten 词频 | Shoui |
+| Jiten Freq | jiten.moe 词频，覆盖大；有 Global 总表和动画、日剧、漫画、电影等分媒体词频，另有汉字词频 | <https://jiten.moe/frequency-dictionaries> |
+| Jiten Anime | 动画向 Jiten 词频，官网分媒体词频中也有 | jiten.moe / Shoui |
 | CC100 | 网页语料词频 | MarvNC / Shoui |
 | BCCWJ | 均衡语料库词频 | MarvNC |
 | Innocent Ranked | Innocent corpus 词频 | MarvNC |
@@ -165,7 +180,7 @@
 | Shoui Misc Frequency | Anime & J-drama、Narou、Novels、VN v2、Wikipedia v2 等 | Shoui |
 | OhTalkWho Frequency | Netflix、Top 100 Shonen、Novel 5k、Visual Novels、JLPT tags 等 | MarvNC |
 | Anacreon Frequency | VN、Narou、BCCWJ2 等 | MarvNC |
-| Leipzig Corpora | 多语言新闻/网页语料词频 | <https://github.com/themoeway/leipzig-freq-dicts> |
+| Leipzig Corpora | 多语言新闻/网页语料词频 | <https://github.com/StefanVukovic99/leipzig-to-yomitan> |
 
 ### Kanji / 字形 / 汉字信息
 
@@ -272,9 +287,7 @@
 
 ---
 
-## 其他语言
-
-### 物书堂 / Monokakido 官网可对应词典
+## 物书堂词典索引
 
 物书堂官网入口：<https://www.monokakido.jp/ja/dictionaries/app/index.html>。下表按内容类型归纳，具体词典请以对应资源页为准。
 
@@ -292,6 +305,10 @@
 | 英語 | 研究社 新英和大辞典 第6版 / オックスフォード英語類語辞典 / ライトハウス英和辞典 第7版 | 英和、類語等；详见上方“英语”专栏 | Monokakido 官网详情 / Proton |
 | 韓国語 | 小学館 韓日・日韓辞典（改訂版） | 韩日・日韩辞典 | Monokakido 官网详情 |
 | その他 | プログレッシブ タイ語辞典 / 研究社 羅和辞典 / 仏独伊西葡露各辞典 | 泰语、拉丁语、法德意西葡俄等双语辞典 | Monokakido 官网详情 |
+
+---
+
+## 其他语言
 
 ### Wiktionary / Kaikki 通用词典
 
