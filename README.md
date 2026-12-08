@@ -188,13 +188,41 @@
 
 ## 英语
 
+### 开源词典包（推荐起步）
+
+[English Yomitan 词典包](https://github.com/W1ght/english-yomitan)：面向中文母语者整理的开源英语词典，Yomitan 和 Fushi 都能直接导入，在 [Releases](https://github.com/W1ght/english-yomitan/releases/latest) 下载 zip，不用解压。
+
+| 文件 | 类型 | 说明 |
+|---|---|---|
+| `ecdict-en-zh.zip` | 英汉 | ECDICT 简明英汉，约 78 万条；音标、分词性中文释义、词形变化，柯林斯星级、牛津 3000、考试范围做成标签 |
+| `wty-en-zh-cleaned.zip` / `wty-en-en-cleaned.zip` | 英汉 / 英英 | 维基词典清理版，删掉 running → rin、better → bettor 这类噪声跳转，常规屈折形保留 |
+| `freq-wordfreq.zip` | 词频 | 多源合成的综合常用度，只装一本词频就选它 |
+| `freq-opensubtitles2018.zip` / `freq-subtlexuk.zip` / `freq-subtlexus.zip` | 词频 | 影视字幕口语词频（综合 / 英式 / 美式） |
+| `freq-bnc.zip` / `freq-google-books.zip` / `freq-google-web.zip` / `freq-brown.zip` | 词频 | 书面、网页语料词频；Ken 版几本修掉了 Excel 日期、残片和噪声词 |
+| `freq-phrases.zip` | 短语词频 | 8.7 万个习语、固定搭配、短语动词在 Google 图书中的频率 |
+| `level-exam.zip` | 分级 | 中考、高考、四六级、考研、雅思、托福、GRE 词表标签 |
+| `level-ngsl.zip` | 分级 | NGSL 核心词及 NAWL、TSL、BSL 词表 |
+| `ipa-en.zip` | 读音 | 英音 / 美音 IPA，英美不同时都列出 |
+
+推荐组合：词频各取一本（综合 wordfreq、口语 OpenSubtitles2018、书面 BNC 或 Google 图书、短语 Ngram 短语）＋考试分级；释义按「英英学习型 → ECDICT / wty-en-zh → wty-en-en」排列，wty-en-en 收词最全但最啰嗦，放最后兜底。英语短语较长，建议把扫描长度从默认 16 调到 32。
+
+### 英英 / 英汉 / 其他来源
+
 | 词典 | 类型 | 说明 | 获取 |
 |---|---|---|---|
-| Seth-OLAD / OLAD-Extra | 英英 | 轻量英英；OLAD-Extra 为补充版本 | <https://github.com/sNC/yomitan-dictionaries> |
-| Kaikki / Wiktionary English | 英英 | Wiktionary 转换，覆盖词形、词源、派生和多义项 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
+| OALD（Seth 版） | 英英 | 牛津高阶，Seth 制作；解压后按说明使用 | [MarvNC English-English](https://github.com/MarvNC/yomitan-dictionaries#english-english) |
+| OALD10 | 英英 / 英汉 | 牛津高阶第 10 版转换脚本，需自备原词典 | <https://github.com/shoujocyber/OALD10-Yomitan-Converter> |
+| LDOCE5++ | 英英 / 英汉 | 朗文当代第 5 版增强版转换 | <https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan> |
+| Umbrella 英英合集 | 英英 / 词频 | Macmillan、New Oxford American、Cambridge、Longman、Wordset 及 FLT 词频 | [MarvNC Google Drive](https://drive.google.com/drive/folders/1APj14ap2yMv0WZvSCEGJq9jfMUpZy6Ao) |
+| Kaikki / Wiktionary English | 英英 / 英汉 | wty 原版，覆盖词形、词源、派生和多义项；噪声跳转较多，可改用上面的清理版 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
 | ejdict | EN-JA | 轻量 EN-JA 开源词典 | MarvNC / 社区转换 |
 | Apple EN-JA / EN-PT / EN-RU | 双语 | Apple Dictionary 来源转换，双语方向按文件名区分 | Discord / MarvNC / 社区转换 |
-| 英语词频 | 词频 | OpenSubtitles、YouTube、CC100、Leipzig 等英文语料，可作为排序和阅读辅助 | MarvNC / Kuuuube / wty |
+| 其他英语词频 | 词频 | COCA、CC100、Leipzig 等英文语料 | MarvNC / Kuuuube / wty |
+
+### 英和 / 物书堂
+
+| 词典 | 类型 | 说明 | 获取 |
+|---|---|---|---|
 | ウィズダム英和・和英辞典（第4版／第3版） | 英和・和英 | 学习型英和・和英，重视语法、语法搭配和自然表达 | Monokakido 官网详情 |
 | ジーニアス英和・和英辞典（第6版／第3版） | 英和・和英 | 经典学习英和・和英，适合日语母语者系统查英语 | Monokakido 官网详情 |
 | オーレックス英和・和英辞典（第3版／第2版） | 英和・和英 | 高中到大学入试、写作和发信用学习辞典 | Monokakido 官网详情 |
