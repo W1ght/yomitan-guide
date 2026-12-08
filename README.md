@@ -209,14 +209,14 @@
 | `level-ngsl.zip` | 分级 | NGSL 核心词及 NAWL、TSL、BSL 词表 |
 | `ipa-en.zip` | 读音 | 英音 / 美音 IPA，英美不同时都列出 |
 
-推荐组合：词频各取一本（综合 wordfreq、口语 OpenSubtitles2018、书面 BNC 或 Google 图书、短语 Ngram 短语）＋考试分级；释义按「英英学习型 → ECDICT / wty-en-zh → wty-en-en」排列，wty-en-en 收词最全但最啰嗦，放最后兜底。英语短语较长，建议把扫描长度从默认 16 调到 32。
+推荐组合：词频各取一本（综合 wordfreq、口语 OpenSubtitles2018、书面 BNC 或 Google 图书、短语 Ngram 短语）＋考试分级；释义按「OALD10（下表，推荐标准双解或沉浸版）→ ECDICT / wty-en-zh → wty-en-en」排列，wty-en-en 收词最全但最啰嗦，放最后兜底。英语短语较长，建议把扫描长度从默认 16 调到 32。
 
 ### 英英 / 英汉 / 其他来源
 
 | 词典 | 类型 | 说明 | 获取 |
 |---|---|---|---|
-| OALD（Seth 版） | 英英 | 牛津高阶，Seth 制作；解压后按说明使用 | [MarvNC](https://github.com/MarvNC/yomichan-dictionaries/files/14957647/oald-release-yomitan.zip) |
-| OALD10 | 英英 / 英汉 | 牛津高阶第 10 版转换脚本，需自备原词典 | <https://github.com/shoujocyber/OALD10-Yomitan-Converter> |
+| **OALD10（推荐）** | 英汉 / 英英 | 牛津高阶第 10 版，由 [shoujocyber 的转换脚本](https://github.com/shoujocyber/OALD10-Yomitan-Converter)从 FreeMdict 的 OALDPEX 转出，保留搭配、词源、近义辨析等专栏，交叉引用可点击继续查词。分三版：**标准双解**（英文释义加中文翻译）、**沉浸版**（正文纯英文，语法标签和导航保留中文提示）、**全英版**（不含任何中文），选一本装即可。成品只发在谷歌云盘（GitHub Releases 页没有附件），zip 不用解压直接导入 | shoujocyber（[标准双解](https://drive.google.com/file/d/1NhRrMl398okQ3wBm8hHp_CFWdYZIlSqM/view)、[沉浸版](https://drive.google.com/file/d/138zjDLrFKuhTSTZx-iNBM2zho3Hs0ZGt/view)、[全英版](https://drive.google.com/file/d/1mLyzyAzlAQ_wBVM3QzWN2-nI-e1hGXy7/view)；V3.3.0，新版本见 [Releases](https://github.com/shoujocyber/OALD10-Yomitan-Converter/releases/latest)） |
+| OALD（Seth 版） | 英英 | 较早的牛津高阶转换，Seth 制作；已有上面的 OALD10 就不用装 | [MarvNC](https://github.com/MarvNC/yomichan-dictionaries/files/14957647/oald-release-yomitan.zip) |
 | LDOCE5++ | 英英 / 英汉 | 朗文当代第 5 版增强版转换 | <https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan> |
 | Umbrella 英英合集 | 英英 / 词频 | Macmillan、New Oxford American、Cambridge、Longman、Wordset 及 FLT 词频 | [Umbrella](https://drive.google.com/drive/folders/1APj14ap2yMv0WZvSCEGJq9jfMUpZy6Ao) |
 | Kaikki / Wiktionary English | 英英 / 英汉 | wty 原版，覆盖词形、词源、派生和多义项；噪声跳转较多，可改用上面的清理版 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
