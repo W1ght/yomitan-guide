@@ -262,13 +262,22 @@
 
 ## 韩语
 
+### KO-ZH / 韩中
+
 | 词典 | 说明 | 获取 |
 |---|---|---|
-| kty-ko-en / kty-ko-zh | Wiktionary 转换 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
+| KRDICT 韩中（KO-ZH KRDICT） | 推荐首选。韩国国立国语院《한국어기초사전》（韩国语学习词典）的简体中文版，55,135 个词头，中文释义由国立国语院官方提供；分带例句和不带例句（`no examples`）两个包。v2（2026-12-03）新增的「名词 + 助词缩约」还原要等 Yomitan 后续版本才生效 | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases/latest)（文件名 `KO-ZH.KRDICT`） |
+| kty-ko-zh | 中文维基词典的韩语词条，开源，体量小、覆盖有限，适合作补充 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/>（源语言 Korean、目标语言 Chinese） |
+
+### 其他韩语词典
+
+| 词典 | 说明 | 获取 |
+|---|---|---|
+| kty-ko-en | Wiktionary 转换（韩英） | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
 | Lyroxide 韩语词典 | 韩语多方向词典 | <https://github.com/Lyroxide/yomitan-ko-dic> |
 | OPENDICT | 韩语单语 | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases) |
 | STDICT / 표준국어대사전 | 韩语单语 | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases) |
-| KRDICT / 한국어기초사전 | 单语/双语基础韩语词典 | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases) / [jarjumarvin](https://github.com/jarjumarvin/yomichan_krdict) / Shoui（[KO-KO](https://drive.google.com/file/d/1LTP_p0s6z4qxlLk6tfKMkYvJn4E9aZbe/view)、[KO-EN](https://drive.google.com/file/d/1M-opD4HupRENzO_sbTJPsBnqAwV8jRAE/view)） |
+| KRDICT / 한국어기초사전 | 单语/双语基础韩语词典；Lyroxide 版有单语和中、英、日等 11 种外语释义版本 | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases) / [jarjumarvin](https://github.com/jarjumarvin/yomichan_krdict) / Shoui（[KO-KO](https://drive.google.com/file/d/1LTP_p0s6z4qxlLk6tfKMkYvJn4E9aZbe/view)、[KO-EN](https://drive.google.com/file/d/1M-opD4HupRENzO_sbTJPsBnqAwV8jRAE/view)） |
 | Hanja Dictionary | 韩语汉字词典 | [jarjumarvin](https://github.com/jarjumarvin/yomichan_krdict) / [peldas](https://github.com/peldas/yomitan-dicts#korean-english) |
 | Conjugation Dictionary | 韩语活用词典 | [jarjumarvin](https://github.com/jarjumarvin/yomichan_krdict) |
 | CC100 Korean | 韩语词频 | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases) / [Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries) |
