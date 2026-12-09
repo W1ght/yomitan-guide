@@ -209,15 +209,15 @@
 | `level-ngsl.zip` | 分级 | NGSL 核心词及 NAWL、TSL、BSL 词表 |
 | `ipa-en.zip` | 读音 | 英音 / 美音 IPA，英美不同时都列出 |
 
-推荐组合：词频各取一本（综合 wordfreq、口语 OpenSubtitles2018、书面 BNC 或 Google 图书、短语 Ngram 短语）＋考试分级；释义按「OALD10（下表，推荐标准双解或沉浸版）→ ECDICT / wty-en-zh → wty-en-en」排列，wty-en-en 收词最全但最啰嗦，放最后兜底。英语短语较长，建议把扫描长度从默认 16 调到 32。
+推荐组合：词频各取一本（综合 wordfreq、口语 OpenSubtitles2018、书面 BNC 或 Google 图书、短语 Ngram 短语）＋考试分级；释义按「LDOCE5++（下表，首选）→ OALD10 → ECDICT / wty-en-zh → wty-en-en」排列，wty-en-en 收词最全但最啰嗦，放最后兜底。英语短语较长，建议把扫描长度从默认 16 调到 32。
 
 ### 英英 / 英汉 / 其他来源
 
 | 词典 | 类型 | 说明 | 获取 |
 |---|---|---|---|
-| **OALD10（推荐）** | 英汉 / 英英 | 牛津高阶第 10 版，由 [shoujocyber 的转换脚本](https://github.com/shoujocyber/OALD10-Yomitan-Converter)从 FreeMdict 的 OALDPEX 转出，保留搭配、词源、近义辨析等专栏，交叉引用可点击继续查词。分三版：**标准双解**（英文释义加中文翻译）、**沉浸版**（正文纯英文，语法标签和导航保留中文提示）、**全英版**（不含任何中文），选一本装即可。成品只发在谷歌云盘（GitHub Releases 页没有附件），zip 不用解压直接导入 | shoujocyber（[标准双解](https://drive.google.com/file/d/1NhRrMl398okQ3wBm8hHp_CFWdYZIlSqM/view)、[沉浸版](https://drive.google.com/file/d/138zjDLrFKuhTSTZx-iNBM2zho3Hs0ZGt/view)、[全英版](https://drive.google.com/file/d/1mLyzyAzlAQ_wBVM3QzWN2-nI-e1hGXy7/view)；V3.3.0，新版本见 [Releases](https://github.com/shoujocyber/OALD10-Yomitan-Converter/releases/latest)） |
+| **LDOCE5++（首选）** | 英汉 / 英英 | 朗文当代高级英语辞典第 5 版增强版（FreeMdict 的 LDOCE5++ V2.15 En-Cn），zitons 转换。释义用词限定在 2000 词以内，最好懂；带音标（英美差异）、●●● 核心词等级、S/W 口语 / 书面频次标记、语法框和词形变化，词条内交叉引用都能点击，自带词频元数据可按词频排序；义项和例句用原生列表，导进 Anki 不带样式表也保留层级。分**英汉双解**和**纯英文**两版，各有标准 / 紧凑排版（紧凑版例句译文同行），选一本装即可 | zitons（[英汉双解](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/download/v2026.10.19/LDOCE5pp_Yomitan_2026.10.19.zip)、[双解紧凑](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/download/v2026.10.19/LDOCE5pp_Yomitan_2026.10.19_compact.zip)、[纯英文](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/download/v2026.10.19/LDOCE5pp_Yomitan_2026.10.19_EN.zip)、[纯英文紧凑](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/download/v2026.10.19/LDOCE5pp_Yomitan_2026.10.19_compact_EN.zip)；v2026.10.19，新版本见 [Releases](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/latest)） |
+| **OALD10** | 英汉 / 英英 | 牛津高阶第 10 版，由 [shoujocyber 的转换脚本](https://github.com/shoujocyber/OALD10-Yomitan-Converter)从 FreeMdict 的 OALDPEX 转出，保留搭配、词源、近义辨析等专栏，交叉引用可点击继续查词。分三版：**标准双解**（英文释义加中文翻译）、**沉浸版**（正文纯英文，语法标签和导航保留中文提示）、**全英版**（不含任何中文），选一本装即可；和 LDOCE5++ 搭配做第二本释义，例句和专栏更丰富。成品只发在谷歌云盘（GitHub Releases 页没有附件），zip 不用解压直接导入 | shoujocyber（[标准双解](https://drive.google.com/file/d/1NhRrMl398okQ3wBm8hHp_CFWdYZIlSqM/view)、[沉浸版](https://drive.google.com/file/d/138zjDLrFKuhTSTZx-iNBM2zho3Hs0ZGt/view)、[全英版](https://drive.google.com/file/d/1mLyzyAzlAQ_wBVM3QzWN2-nI-e1hGXy7/view)；V3.3.0，新版本见 [Releases](https://github.com/shoujocyber/OALD10-Yomitan-Converter/releases/latest)） |
 | OALD（Seth 版） | 英英 | 较早的牛津高阶转换，Seth 制作；已有上面的 OALD10 就不用装 | [MarvNC](https://github.com/MarvNC/yomichan-dictionaries/files/14957647/oald-release-yomitan.zip) |
-| LDOCE5++ | 英英 / 英汉 | 朗文当代第 5 版增强版转换 | <https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan> |
 | Umbrella 英英合集 | 英英 / 词频 | Macmillan、New Oxford American、Cambridge、Longman、Wordset 及 FLT 词频 | [Umbrella](https://drive.google.com/drive/folders/1APj14ap2yMv0WZvSCEGJq9jfMUpZy6Ao) |
 | Kaikki / Wiktionary English | 英英 / 英汉 | wty 原版，覆盖词形、词源、派生和多义项；噪声跳转较多，可改用上面的清理版 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
 | ejdict | EN-JA | 轻量 EN-JA 开源词典 | 社区转换 |
