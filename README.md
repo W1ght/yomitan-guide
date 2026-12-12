@@ -4,6 +4,8 @@
 
 主要整理自 [MarvNC](https://github.com/MarvNC/yomitan-dictionaries)、[Shoui](https://learnjapanese.moe/resources/#dictionaries)、[Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries)、[Wiktionary to Yomitan](https://github.com/yomidevs/wiktionary-to-yomitan) 和 [FreeMdict](https://forum.freemdict.com)。Yomitan 的安装和用法见[官方文档](https://yomitan.wiki/)。
 
+**一次下载全部**：本指南作者转换和修订的词典（英语释义、搭配、近义词、语法、词频分级、英和，以及日语文法）都放在 [Google Drive 合集](https://drive.google.com/drive/folders/1ucvvalYgDn5AegyNVA6SxmdQCInIAYF9)，按用途分好文件夹，整个文件夹可以一键打包下载。每本 zip 里都带 GitHub 更新地址，导入后在 Yomitan 词典列表里点「Check for updates」（Fushi：检查更新）就能直接从 GitHub 拿到新版，不用再回网盘找。
+
 ---
 
 ## 日语词典
@@ -195,7 +197,7 @@
 
 ### 开源词典包（推荐起步）
 
-[English Yomitan 词典包](https://github.com/W1ght/english-yomitan)：面向中文母语者整理的开源英语词典，Yomitan 和 Fushi 都能直接导入，在 [Releases](https://github.com/W1ght/english-yomitan/releases/latest) 下载 zip，不用解压。
+[English Yomitan 词典包](https://github.com/W1ght/english-yomitan)：面向中文母语者整理的开源英语词典，Yomitan 和 Fushi 都能直接导入，在 [Releases](https://github.com/W1ght/english-yomitan/releases/latest) 下载 zip，不用解压。下面两张表里 W1ght 制作的词典也可以从 [Google Drive 合集](https://drive.google.com/drive/folders/1ucvvalYgDn5AegyNVA6SxmdQCInIAYF9) 一次下载全部。
 
 | 文件 | 类型 | 说明 |
 |---|---|---|
