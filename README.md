@@ -209,7 +209,7 @@
 | `level-ngsl.zip` | 分级 | NGSL 核心词及 NAWL、TSL、BSL 词表 |
 | `ipa-en.zip` | 读音 | 英音 / 美音 IPA，英美不同时都列出 |
 
-推荐组合：词频各取一本（综合 wordfreq、口语 OpenSubtitles2018、书面 BNC 或 Google 图书、短语 Ngram 短语）＋考试分级；释义按「LDOCE5++（下表，首选）→ OALD10 → ECDICT / wty-en-zh → wty-en-en」排列，wty-en-en 收词最全但最啰嗦，放最后兜底。短语查得多的话，再加韦氏完整版（Merriam-Webster Unabridged，下表）兜底；短语动词专项和韦氏高阶 / 大学词典目前只有 MDX，见下表说明。英语短语较长，建议把扫描长度从默认 16 调到 32。
+推荐组合：词频各取一本（综合 wordfreq、口语 OpenSubtitles2018、书面 BNC 或 Google 图书、短语 Ngram 短语）＋考试分级；释义按「LDOCE5++（下表，首选）→ OALD10 → ECDICT / wty-en-zh → wty-en-en」排列，wty-en-en 收词最全但最啰嗦，放最后兜底。短语查得多的话，加牛津短语动词词典（下表，专查短语动词）和韦氏完整版（Merriam-Webster Unabridged）兜底；韦氏高阶 / 大学词典目前只有 MDX，见下表说明。英语短语较长，建议把扫描长度从默认 16 调到 32。
 
 ### 英英 / 英汉 / 其他来源
 
@@ -221,7 +221,7 @@
 | Merriam-Webster Unabridged | 英英 | 韦氏完整版（2024 MDX 转换），美式英语，收词和短语、习语远多于学习型词典，LDOCE5++ / OALD10 查不到的短语可以拿它兜底；保留音标文字、词性、例句、短语和词源，不含发音音频和插图。导入后建议在 Yomitan 设置里关掉 `Part of speech filtering`，否则部分屈折形查不到。约 50 MB | BilderLoong（[下载](https://github.com/BilderLoong/yomitan-dictionary/releases/latest/download/Merriam-Webster-Unabridged.zip)；新版本见 [Releases](https://github.com/BilderLoong/yomitan-dictionary/releases/latest)） |
 | 韦氏高阶英汉双解（MALDPE） | 英汉 MDX | 韦氏高阶学习词典（*Merriam-Webster's Advanced Learner's English Dictionary*）2019 英汉双解完美版，约 9.1 万词头，释义浅，偏美式。只有 MDX，Yomitan 不能直接导入，可在 Fushi 等支持 MDX 的工具里用；作者在欧路词典上测试，配置页等脚本功能在其他 App 可能不全 | [FreeMdict 帖子](https://forum.freemdict.com/t/topic/25795)（百度网盘） |
 | 韦氏大学词典 第 11 版（Collegiate） | 英英 MDX | 面向母语者的韦氏大学词典，比学习型词典难、比完整版精简，短语和习语覆盖好。只有 MDX，用法同上；有普通版和带图片发音的 Pic&Sound 版（mdd 约 214 MB） | [FreeMdict 下载目录](https://downloads.freemdict.com/Recommend/Collections/Merriam-Webster/) |
-| 牛津短语动词词典 第 2 版（重构版） | 英汉 MDX | *Oxford Phrasal Verbs Dictionary* 英汉双解第 2 版，专查短语动词，按动词列出全部搭配、释义、例句和派生词；重构版改成清爽的现代排版，不再需要 mdd。只有 MDX，用法同上 | [FreeMdict 帖子](https://forum.freemdict.com/t/topic/44856)（[FreeMdict Cloud](https://cloud.freemdict.com/index.php/s/79ZE6yRYKqBZCaT)） |
+| **牛津短语动词词典 第 2 版** | 英汉 | *Oxford Phrasal Verbs Dictionary* 英汉双解第 2 版，专查短语动词，由 FreeMdict 重构版 MDX 转换。一个短语动词一个词条，划 `put up with` 直接出对应释义；sb / sth 占位、斜杠和括号写法都展开成原文能查到的形式，`putting it off`、`came across`、`gave up` 这类变形也能命中；`put`、`get` 等动词词头只保留音标、习语和可点击的短语目录。保留双语例句、同义词、语法框和 KEY（最常用）标记，深浅主题自适应 | W1ght（[下载](https://github.com/W1ght/oxford-phrasal-verbs-yomitan/releases/latest/download/oxford-phrasal-verbs-2nd-yomitan.zip)；新版本见 [Releases](https://github.com/W1ght/oxford-phrasal-verbs-yomitan/releases/latest)；源 MDX 见 [FreeMdict 帖子](https://forum.freemdict.com/t/topic/44856)） |
 | Umbrella 英英合集 | 英英 / 词频 | Macmillan、New Oxford American、Cambridge、Longman、Wordset 及 FLT 词频 | [Umbrella](https://drive.google.com/drive/folders/1APj14ap2yMv0WZvSCEGJq9jfMUpZy6Ao) |
 | Kaikki / Wiktionary English | 英英 / 英汉 | wty 原版，覆盖词形、词源、派生和多义项；噪声跳转较多，可改用上面的清理版 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
 | ejdict | EN-JA | 轻量 EN-JA 开源词典 | 社区转换 |
