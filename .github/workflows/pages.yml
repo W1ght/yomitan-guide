@@ -1,0 +1,45 @@
+# 把 README 构建成网站 https://w1ght.github.io/yomitan-guide/
+# 主题和构建脚本与英语沉浸学习指南共用，取自 W1ght/immersion-english
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths: [README.md, .github/workflows/pages.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: W1ght/immersion-english
+          path: .site-builder
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install markdown-it-py
+      - run: python .site-builder/build.py --guide README.md --out site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
