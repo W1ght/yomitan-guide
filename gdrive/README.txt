@@ -7,7 +7,7 @@ Yomitan / Fushi 词典合集。zip 不用解压，直接在 Yomitan 设置 → D
 有新版会直接从 GitHub 下载，不用再回这里找。
 
 选哪几本、怎么搭配：Yomitan 词典指南
-  https://w1ght.github.io/immersion-english/yomitan/
+  https://w1ght.github.io/yomitan-guide/
 
 英语推荐起步：
   释义：LDOCE5++（ldoce5pp）→ 柯林斯高阶英汉双解（cobuild-advanced-en-zh）→ OALD10 → ECDICT / wty-en-zh
@@ -18,7 +18,7 @@ Yomitan / Fushi 词典合集。zip 不用解压，直接在 Yomitan 设置 → D
 源码与发布页：
   https://github.com/W1ght/english-yomitan               开源英语包（词频、分级、IPA、ECDICT、维基词典）
   https://github.com/W1ght/english-yomitan-commercial    LDOCE5++ / OALD10 / 英和 修订版
-  https://github.com/W1ght/monokakido-yomitan            物書堂英语词典（柯林斯双解、CED、OCD、OLT、PEU）
+  https://github.com/W1ght/monokakido-yomitan            物书堂英语词典（柯林斯双解、CED、OCD、OLT、PEU）
   https://github.com/W1ght/mw-unabridged-yomitan         韦氏完整版
   https://github.com/W1ght/mw-advanced-learners-yomitan  韦氏高阶英汉双解
   https://github.com/W1ght/oxford-phrasal-verbs-yomitan  牛津短语动词词典

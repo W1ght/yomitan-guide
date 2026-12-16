@@ -4,13 +4,13 @@
 
 内容主要整理自 [MarvNC](https://github.com/MarvNC/yomitan-dictionaries)、[Shoui](https://learnjapanese.moe/resources/#dictionaries)、[Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries)、[Wiktionary to Yomitan](https://github.com/yomidevs/wiktionary-to-yomitan) 和 [FreeMdict](https://forum.freemdict.com)。Yomitan 的安装与用法见[官方文档](https://yomitan.wiki/)。
 
-**一次下载全部**：本指南作者转换与修订的词典（英语释义、搭配、近义词、语法、词频分级、英和，以及日语语法）均收录在 [Google Drive 合集](https://drive.google.com/drive/folders/1ucvvalYgDn5AegyNVA6SxmdQCInIAYF9)，按用途分好文件夹，支持整夹一键打包下载。每个 zip 包均内置 GitHub 更新地址，导入后在 Yomitan 词典列表中点击「Check for updates」（Fushi 中为「检查更新」）即可直接从 GitHub 获取新版，无需再返回网盘查找。
+**一次下载全部**：本指南作者转换与修订的词典（英语释义、搭配、近义词、语法、词频分级、英和，以及部分日语语法与专题词典）均收录在 [Google Drive 合集](https://drive.google.com/drive/folders/1ucvvalYgDn5AegyNVA6SxmdQCInIAYF9)，按用途分好文件夹，支持整夹一键打包下载。每个 zip 包均内置 GitHub 更新地址，导入后在 Yomitan 词典列表中点击「Check for updates」（Fushi 中为「检查更新」）即可直接从 GitHub 获取新版，无需再返回网盘查找。
 
 ---
 
 ## 日语词典
 
-**本指南的物书堂日语版**：[monokakido-yomitan](https://github.com/W1ght/monokakido-yomitan) 从物书堂（Monokakido）App 数据重新转换了 11 本词典，涵盖新明解第 8 版、岩波第 8 版、新選第 10 版、現代新国語第 7 版、精選版 日本国語大辞典、角川類語新辞典、研究社 日本語コロケーション辞典、クラウン日中辞典，以及日本語文法辞典（基本編 / 上級編）和日本語文型辞典（英語版）三本日英语法书。词头索引取自物书堂原生搜索索引，支持假名、不同汉字写法及惯用句查询，内置活用规则（可将「歩いた」「勉強させられた」还原为辞书形），保留原版排版与振假名，并支持检查更新；可在 [Releases](https://github.com/W1ght/monokakido-yomitan/releases/latest) 下载。
+**本指南的物书堂日语版**：[monokakido-yomitan](https://github.com/W1ght/monokakido-yomitan) 从物书堂（Monokakido）App 数据重新转换了 11 本词典，涵盖新明解第 8 版、岩波第 8 版、新選第 10 版、現代新国語第 7 版、精選版 日本国語大辞典、角川類語新辞典、研究社 日本語コロケーション辞典、クラウン日中辞典，以及日本語文法辞典（基本編 / 上級編）和日本語文型辞典（英語版）三本英文讲解的日语语法书。词头索引取自物书堂原生搜索索引，支持假名、不同汉字写法及惯用句查询，内置活用规则（可将「歩いた」「勉強させられた」还原为辞书形），保留原版排版与振假名，并支持检查更新；可在 [Releases](https://github.com/W1ght/monokakido-yomitan/releases/latest) 下载。
 
 **另一份日语合集**：[Fushi 日语词典合集（Google Drive）](https://drive.google.com/drive/folders/1gSWXNXX51SkRujbBm0yzFEyFL9LdMbdE)。其中大辞泉 第二版（含插图）、小学館日中辞典 第三版（支持检查更新）、研究社 日本語口語表現辞典 第二版、日本国語大辞典 第二版全本（约 900 MB）的排版和收录均比其他流传版本更完整，推荐优先使用；大辞林 第四版、三省堂国語辞典 第八版则与常见社区版相同。
 
@@ -21,7 +21,7 @@
 | 用途 | 词典 |
 |---|---|
 | 中文释义 | Jitendex 中文版、wty-ja-zh（见下方「日中（JP-ZH）」） |
-| 英文释义（兜底） | Jitendex、研究社 新和英大辞典（中文版经机器翻译后校订，拿不准时可对照英文原版） |
+| 英文释义（兜底） | Jitendex、研究社 新和英大辞典（Jitendex 中文版经模型翻译并校订，存疑时可对照英文原版） |
 | 专名 | JMnedict |
 | 语法 | dojg-consolidated-v1_01 |
 | 词频 | JPDB v2.2 Kana Display Only、Jiten Freq、CC100、BCCWJ |
@@ -53,8 +53,8 @@
 | 研究社 新和英大辞典 第5版 | 高质量日英词典；社区常推荐将 Bint 版与 epistularum 版互补使用 | [MarvNC](https://drive.google.com/file/d/12ygDc0cd1JazPxD_t86Er8U0bmOrzQvv/view) / [Shoui](https://drive.google.com/file/d/1fZCWwK_H5DJfnpyiDGfRaUhdQzgIDh0H/view) / [FreeMdict](https://forum.freemdict.com) |
 | NEW 斎藤和英大辞典 | 例句丰富的日英词典 | [MarvNC](https://drive.google.com/file/d/12kH_D0beYXSORkYvHDHTz6LmlEFerqCz/view) / [Shoui](https://drive.google.com/file/d/1kNHidqUpxx_veAIp2pZZjW7h2uCtMKnU/view) |
 | Babylon Japanese-English | 收录的组合词变体较多，可作补充查词，但排版格式可能不如 Jitendex | <https://github.com/peldas/yomitan-dicts> |
-| Onomatoproject | 日英拟声词、拟态词资料 | [MarvNC](https://drive.google.com/file/d/15bI1-H4tnFXaAbi0mz_CE7dYjKRoSkej/view) / [Shoui](https://drive.google.com/file/d/1HSVGisU697vsXUxdaLJ_UP_IRJB8BUJZ/view) |
-| プログレッシブ和英中辞典 | 日英中辞典，社区版本多由 Kotobank、MDX 或 LogoVista 来源转换而来 | Discord / [FreeMdict](https://forum.freemdict.com) |
+| Onomatoproject | 日英拟声词与拟态词专题资料 | [MarvNC](https://drive.google.com/file/d/15bI1-H4tnFXaAbi0mz_CE7dYjKRoSkej/view) / [Shoui](https://drive.google.com/file/d/1HSVGisU697vsXUxdaLJ_UP_IRJB8BUJZ/view) |
+| プログレッシブ和英中辞典 | 中型日英词典，社区版本多由 Kotobank、MDX 或 LogoVista 来源转换而来 | Discord / [FreeMdict](https://forum.freemdict.com) |
 
 ### 日语多语言 / 专名 / 汉字
 
@@ -87,7 +87,7 @@
 | 実用日本語表現辞典 | 收录网络用语、新词与惯用表达，适合查阅现代日常及网络词汇，强烈推荐 | [MarvNC](https://drive.google.com/file/d/13BH7EG-8iuUfbRwS6M6L9fV7uDykgMsL/view) / Shoui（[标准版](https://drive.google.com/file/d/1vsko6-vDDMDC2zp_BD0o99SHc0WoOR5U/view)、[Extended](https://drive.google.com/file/d/1Szy4XWC6KEa2w7rVyjuJqxXuOfEnsjpr/view)） |
 | Pixiv / PixivLight | 收录同人、网络流行语与百科词条；PixivLight 为更轻量的精简版 | <https://github.com/MarvNC/pixiv-yomitan/releases> / [MarvNC](https://drive.google.com/file/d/19a6ito4wBVeSzsjHhrcLkVhxNG-T545_/view)（PixivLight） / Shoui（[Pixiv](https://drive.google.com/file/d/1racVrOpG87gYAztFiKOOaYSe9mldF2oX/view)、[PixivLight](https://drive.google.com/file/d/1JxV-_VWphxapk7DPFgn52H--PYfaMS06/view)） |
 | niconico-pixiv Terms | 收录 niconico 与 Pixiv 平台相关的专题词条，可作网络用语词典的补充 | [MarvNC](https://github.com/MarvNC/yomichan-dictionaries/raw/master/dl/%5BOther%5D%20Nico-Pixiv.zip) |
-| JA Wikipedia | 日语维基百科词条，查百科知识和背景信息 | [MarvNC](https://drive.google.com/file/d/14aNH8TeVDIk_EeW1zh4Os8VN7smK4vPd/view) / [uchagikun](https://drive.google.com/file/d/1H2kRSoDW6Y2h0FqVQxwsjSre_zDo-C0H/view) |
+| JA Wikipedia | 日语维基百科词条，适合查阅百科知识与背景信息 | [MarvNC](https://drive.google.com/file/d/14aNH8TeVDIk_EeW1zh4Os8VN7smK4vPd/view) / [uchagikun](https://drive.google.com/file/d/1H2kRSoDW6Y2h0FqVQxwsjSre_zDo-C0H/view) |
 | JA Wikipedia Proper Nouns | 从日语维基百科提取的专有名词词典，适合作为专名查询补充 | [MarvNC](https://drive.google.com/file/d/1wutXNjnUsmGWh-CFffOONQG6-UoHqMZs/view) |
 | 日本語俗語辞書 / Living Japanese Slang / ネット用語辞典「ネット王子」 | 俗语、口语与网络用语合集，适合补充常规国语词典未收录的流行表达 | MarvNC（[俗語辞書](https://drive.google.com/file/d/13avBBS6xo6lampZsAq7UZO4-_6pV9C6I/view)、[Living Slang](https://drive.google.com/file/d/15Cf_CzA9eQGZ5m2Mn0OxYKbwfym6Gnub/view)、[ネット王子](https://drive.google.com/file/d/1V0LcvwZRZyqzUnI-4l_FYsUECKLmIw_E/view)） / [uchagikun](https://drive.google.com/file/d/1OU5-3A4YD6YsDI5EwZyQudUcG0mSlehU/view)（ネット王子） |
 | surasura Onomatopoeia | 日语拟声词与拟态词词典，附带解释与例句 | [MarvNC](https://drive.google.com/file/d/133KUU7ZsXdAX1_Vl1KZxsB_X-6i-8iY8/view) / [Shoui](https://drive.google.com/file/d/1ivhrb9gFlZLUgHxLT6chMOM-Gg3jQGMO/view) |
@@ -106,8 +106,8 @@
 | 全国方言辞典 / Weblio大阪弁 | 日语方言词典；其中全国方言辞典即 goo 辞書的方言辞典，Weblio大阪弁专收大阪方言 | [MarvNC](https://drive.google.com/file/d/12uesH655LV_iEmIG9bqfOI49GHu34wZs/view)（全国方言） / [Shoui](https://drive.google.com/file/d/1K8FTlJ8c-sNtTpk6RDiW0VRp5_vZnk6j/view)（全国方言） / [uchagikun](https://drive.google.com/file/d/1iW72b8mMAtRxXfdg7GZMYd9mvE5r-owG/view)（大阪弁） |
 | 新語時事用語辞典 | 收录新词与时事用语，适合补充常规词典未及更新的当代词汇 | [MarvNC](https://drive.google.com/file/d/12q6AMfnIfo_j7Tl_9XhwXsGI0Ok9FTug/view) / [Shoui](https://drive.google.com/file/d/1Jn91S3vtJFz1eQkVTHGhPttGiszhYMaP/view) |
 | IMIDASの日本語辞典 | 时事与现代词语参考资料，适合作为现代日语词典的补充 | [uchagikun](https://drive.google.com/file/d/1nceThhVI3ownVLjJkRG4smQ2qhWz455p/view) |
-| コトバの意味辞典 / gimon-sukkiri.jp | 轻量词义解释网站的资料，快速了解日常用语含义 | uchagikun（[コトバの意味](https://drive.google.com/file/d/139MmIcved5-zOkv4zfmSpBwW_wjfTvu1/view)、[gimon-sukkiri](https://drive.google.com/file/d/1loRy0cBb2RCM1C2D0HGD3EuZRctFXI4R/view)） |
-| Gogen Yurai | 日语语源资料，查词语的起源与由来 | [MarvNC](https://drive.google.com/file/d/12e6z5ydWDadYiXkqJqufft6ov6-T3TK6/view) / [Shoui](https://drive.google.com/file/d/1Ybqd3is9ol75dioaldVI93-p0puX9bY0/view) |
+| コトバの意味辞典 / gimon-sukkiri.jp | 轻量词义解释网站资料，适合快速了解日常用语含义 | uchagikun（[コトバの意味](https://drive.google.com/file/d/139MmIcved5-zOkv4zfmSpBwW_wjfTvu1/view)、[gimon-sukkiri](https://drive.google.com/file/d/1loRy0cBb2RCM1C2D0HGD3EuZRctFXI4R/view)） |
+| Gogen Yurai | 日语语源资料，适合查阅词语的起源与由来 | [MarvNC](https://drive.google.com/file/d/12e6z5ydWDadYiXkqJqufft6ov6-T3TK6/view) / [Shoui](https://drive.google.com/file/d/1Ybqd3is9ol75dioaldVI93-p0puX9bY0/view) |
 | 複合語起源 / 違い・語源辞典オンライン | 复合词起源、近义词差异与语源资料 | [MarvNC](https://drive.google.com/file/d/13IFpjR80_ifYWWglNaqQ9i7Y7YiHCsXo/view)（複合語起源） / uchagikun（[違い・語源](https://drive.google.com/file/d/1O4d47oNSiPkdFTkLzDfwmGtqMBBPLRYX/view)、[複合語起源](https://drive.google.com/file/d/1zln0XGuyzXfAHIxb8nAfnA7imL85Bu7R/view)） / [Shoui](https://drive.google.com/file/d/1SqAIcrtOX3lqbXDm9LZs2i426y_IYrcF/view)（複合語起源） |
 | 対義語辞典オンライン / 類語辞典オンライン / 数え方辞典オンライン | 分别涵盖反义词、近义词与日语计数方式的在线专题词典 | MarvNC（[対義語](https://drive.google.com/file/d/15O0xQ4IqkX02FVf9y8FjAZlxdj-szRDH/view)、[類語](https://drive.google.com/file/d/14lStH2mXL6QHohdZvie9rBM5T-V2BTSd/view)、[数え方](https://drive.google.com/file/d/14shkemwXLV29qW37rGPMvmeCgtLrtWe8/view)） |
 | Jitenon 系列 | Jitenon 旗下的四字熟语、故事谚语惯用句及国语在线参考资料 | <https://yoji.jitenon.jp/> / <https://kotowaza.jitenon.jp/> / <https://kokugo.jitenon.jp/> |
@@ -124,14 +124,14 @@
 | 日本語文法辞典（基本編 / 上級編）物书堂版 | *A Dictionary of Basic / Advanced Japanese Grammar* 的物书堂版转换，英文讲解，按语法项（〜ばかり、〜うちに）查询 | [基本編](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/dictionary-of-basic-japanese-grammar.zip) / [上級編](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/dictionary-of-advanced-japanese-grammar.zip) |
 | 日本語文型辞典（英語版）物书堂版 | 日本語文型辞典的英语版，收录约 1100 个句型，按句型查询 | [本指南物书堂版](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/japanese-sentence-patterns.zip) |
 | 日本語文型辞典 | Antimony 制作的纯日语版文型词典；面向日语教育的英语版见上一行 | <https://github.com/HuangAntimony/Nihongo-Bunkei-Jiten> / [物书堂官网](https://www.monokakido.jp/ja/dictionaries/index.html) |
-| [日本語文法辞典（基本編）改訂第2版](https://www.monokakido.jp/ja/dictionaries/jgdb/index.html) / [日本語文法辞典（上級編）](https://www.monokakido.jp/ja/dictionaries/jgda/index.html) | 日语学习用语法书；基本編讲初级语法，上級編讲高级语法 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/index.html) / [Shoui](https://drive.google.com/file/d/1DRFhsmAr6wVs1SG9MRNvgkEvs6Yrpgig/view) |
-| [KANJI IN CONTEXT](https://www.monokakido.jp/ja/dictionaries/kic/index.html) | 面向中高级学习者的汉字与词汇资料 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/kic/index.html) |
-| Handbook of Japanese Grammar | 英文撰写的日语语法手册 | [Shoui](https://drive.google.com/file/d/1s0kyOcGb4RFoa-1aRuGiTeKtDKx4hET6/view) |
+| [日本語文法辞典（基本編）改訂第2版](https://www.monokakido.jp/ja/dictionaries/jgdb/index.html) / [日本語文法辞典（上級編）](https://www.monokakido.jp/ja/dictionaries/jgda/index.html) | 日语学习用语法书（英文讲解）；基本編讲初级语法，上級編讲高级语法，本指南转换版见上方 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/index.html) / [Shoui](https://drive.google.com/file/d/1DRFhsmAr6wVs1SG9MRNvgkEvs6Yrpgig/view) |
+| [KANJI IN CONTEXT](https://www.monokakido.jp/ja/dictionaries/kic/index.html) | 面向中高级学习者的语境汉字与词汇参考资料 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/kic/index.html) |
+| Handbook of Japanese Grammar | 英文编写的日语语法参考手册 | [Shoui](https://drive.google.com/file/d/1s0kyOcGb4RFoa-1aRuGiTeKtDKx4hET6/view) |
 | どんなときどう使う 日本語表現文型辞典 | 按使用场景讲解句型的日语表达文型词典 | [MarvNC](https://drive.google.com/file/d/13pTJrkKKKDIiofIPlpvWjQWKDfwdB1_J/view) / [aiko-tanaka](https://github.com/aiko-tanaka/Grammar-Dictionaries) / [Shoui](https://drive.google.com/file/d/1VHcsiio8LPUot2HexUBLLBcJCKoPRPZx/view) |
-| 毎日のんびり日本語教師 | 同名日语教学网站的语法解说 | [MarvNC](https://drive.google.com/file/d/13uFUv-P6NPC9Js1TXD0DbKaUNidtkaNw/view) / [aiko-tanaka](https://github.com/aiko-tanaka/Grammar-Dictionaries) / [Shoui](https://drive.google.com/file/d/10QMon1TSq0HE8-XHle4Jc5wuPopBEWgd/view) |
-| 絵でわかる日本語 | 同名网站的图解语法与用法解说 | [MarvNC](https://drive.google.com/file/d/15YM67i9qAjO3NPjhzJP6Yvxfr7JMVLcI/view) / [aiko-tanaka](https://github.com/aiko-tanaka/Grammar-Dictionaries) / [Shoui](https://drive.google.com/file/d/1SnmGPLRyrA7Gadlq5K8th2-z8VK1J6F3/view) / [uchagikun](https://drive.google.com/file/d/1rtfXyyN8AQ4EfxT-ojVDqCBYhFLXIX5x/view) |
-| JLPT 文法解説まとめ | JLPT 各级语法解说合集 | [MarvNC](https://drive.google.com/file/d/13oOk65T8rUkd2mydvj926RLv0FkIxV5N/view) / [aiko-tanaka](https://github.com/aiko-tanaka/Grammar-Dictionaries) / [Shoui](https://drive.google.com/file/d/1RW9R3vNxMbHRkQhfgPj6V0U8z3PXNwDh/view) |
-| Bunpro Grammar | 根据 Bunpro 语法点整理的语法词典 | Discord / [MarvNC](https://drive.google.com/file/d/1y_MAi2IDr-aoH-_ECNcWSw-evBYeKXMR/view) / [Shoui](https://drive.google.com/file/d/1beCUaLQ3MvUoWIrpqKqY-KP6fyCrFxFW/view) |
+| 毎日のんびり日本語教師 | 摘自同名日语教学网站的语法解说资料 | [MarvNC](https://drive.google.com/file/d/13uFUv-P6NPC9Js1TXD0DbKaUNidtkaNw/view) / [aiko-tanaka](https://github.com/aiko-tanaka/Grammar-Dictionaries) / [Shoui](https://drive.google.com/file/d/10QMon1TSq0HE8-XHle4Jc5wuPopBEWgd/view) |
+| 絵でわかる日本語 | 摘自同名网站的图解语法与用法解说资料 | [MarvNC](https://drive.google.com/file/d/15YM67i9qAjO3NPjhzJP6Yvxfr7JMVLcI/view) / [aiko-tanaka](https://github.com/aiko-tanaka/Grammar-Dictionaries) / [Shoui](https://drive.google.com/file/d/1SnmGPLRyrA7Gadlq5K8th2-z8VK1J6F3/view) / [uchagikun](https://drive.google.com/file/d/1rtfXyyN8AQ4EfxT-ojVDqCBYhFLXIX5x/view) |
+| JLPT 文法解説まとめ | JLPT 各级别语法解说合集 | [MarvNC](https://drive.google.com/file/d/13oOk65T8rUkd2mydvj926RLv0FkIxV5N/view) / [aiko-tanaka](https://github.com/aiko-tanaka/Grammar-Dictionaries) / [Shoui](https://drive.google.com/file/d/1RW9R3vNxMbHRkQhfgPj6V0U8z3PXNwDh/view) |
+| Bunpro Grammar | 基于 Bunpro 语法点整理的语法词典 | Discord / [MarvNC](https://drive.google.com/file/d/1y_MAi2IDr-aoH-_ECNcWSw-evBYeKXMR/view) / [Shoui](https://drive.google.com/file/d/1beCUaLQ3MvUoWIrpqKqY-KP6fyCrFxFW/view) |
 
 ### 声调（Pitch Accent）
 
@@ -145,19 +145,19 @@
 | Counters & Suffixes / Kanjium 2 / kotu_pitch | 量词与后缀、Kanjium、kotu 的声调资料 | Shoui（[Counters](https://drive.google.com/file/d/1gvAAHuyOuMsAlBMNcxh57On2RkMcwRDK/view)、[Kanjium 2](https://drive.google.com/file/d/1Bdk0mf9BEezTVYymT9LjoZDzaKltOIjx/view)、[kotu](https://drive.google.com/file/d/1ZX46VdQksXMs3zyKyZHxTTlKk07bFMbF/view)） |
 | Wadoku Pitch | 从 Wadoku 提取的声调资料 | Discord |
 | Kansai Pitch | 关西方言的声调资料 | Discord / MediaFire |
-| NHK 1998 | 旧版 NHK 声调辞典，社区一般建议优先用 2016 版 | [Shoui](https://drive.google.com/file/d/1Bb0VErUBUShrCnWiP6QtYT9g1lGZjcM6/view) |
+| NHK 1998 | 旧版 NHK 声调辞典，社区一般建议优先使用 2016 版 | [Shoui](https://drive.google.com/file/d/1Bb0VErUBUShrCnWiP6QtYT9g1lGZjcM6/view) |
 
 ### 日语词频
 
 | 词典 | 说明 | 获取 |
 |---|---|---|
 | JPDB v2.2 Frequency Kana | Kuuuube 推荐的版本，同时显示词频和假名写法的频率 | <https://github.com/Kuuuube/yomitan-dictionaries> / [MarvNC](https://drive.google.com/file/d/1-x9IYhKU-zCS_Uj31XgGjWp5YYtOX4s0/view) |
-| JPDB v2.2 Kana Display Only | 适合作排序用词频；假名频率只显示、不参与排序 | <https://github.com/Kuuuube/yomitan-dictionaries> |
+| JPDB v2.2 Kana Display Only | 适合作为排序用词频；假名频率仅作展示、不参与排序 | <https://github.com/Kuuuube/yomitan-dictionaries> |
 | BCCWJ SUW LUW Combined | Kuuuube 合并 SUW 与 LUW 的版本，节省弹窗空间 | <https://github.com/Kuuuube/yomitan-dictionaries> |
 | H Frequency | 基于约 13,000 部语音作品脚本，偏向成人向作品，语料较小 | <https://github.com/Kuuuube/yomitan-dictionaries> |
 | JMdict Frequency | 基于 JMdict 的新闻标签（news tags）；Kuuuube 明确不推荐，仅作参考 | <https://github.com/Kuuuube/yomitan-dictionaries> |
-| Jiten Freq | jiten.moe 词频，覆盖面大；有 Global 总表和动画、日剧、漫画、电影等分媒体词频，另有汉字词频 | <https://jiten.moe/frequency-dictionaries> / [MarvNC](https://drive.google.com/file/d/18i5NeS-wWJTFcNSj5RwIlxQ7Sr93lzXd/view) |
-| Jiten Anime | 动画语料的 Jiten 词频，官网的分媒体词频中也有 | [jiten.moe](https://jiten.moe/frequency-dictionaries) / [Shoui](https://drive.google.com/file/d/1wMWXVjLrRmgbf_fKpDn0B8N9Sxc3EQJw/view) |
+| Jiten Freq | jiten.moe 词频，覆盖面广；除 Global 总表外，还提供动画、日剧、漫画、电影等分媒体词频及汉字词频 | <https://jiten.moe/frequency-dictionaries> / [MarvNC](https://drive.google.com/file/d/18i5NeS-wWJTFcNSj5RwIlxQ7Sr93lzXd/view) |
+| Jiten Anime | 基于动画语料的 Jiten 词频，亦收录于官网的分媒体列表中 | [jiten.moe](https://jiten.moe/frequency-dictionaries) / [Shoui](https://drive.google.com/file/d/1wMWXVjLrRmgbf_fKpDn0B8N9Sxc3EQJw/view) |
 | CC100 | 基于 CC100 网页语料的词频 | [MarvNC](https://drive.google.com/file/d/13KVdN6EN4EmWTLjlJA-qFZzHf_O0yDep/view) / [Shoui](https://drive.google.com/file/d/1_AYh1VtCq0cj1hXtFO15zRuPUUhUCSHD/view) |
 | BCCWJ | 现代日语书面语均衡语料库（BCCWJ）词频 | [MarvNC](https://drive.google.com/file/d/15dtB25UU5S4Dch3qErEO_iwPF0PnuvsU/view)（SUW LUW） / [Shoui](https://drive.google.com/file/d/1uNIwZmEv_q3eC6GyIiDDnzccUPCrZNg3/view) |
 | Innocent Ranked | Innocent Corpus 的排名词频 | [MarvNC](https://drive.google.com/file/d/13XkuIF8PvURW8AjTUDzRFZ1iZ1RD_nkF/view) / [Shoui](https://drive.google.com/file/d/1vnhmBH8t_8CdIJrOXJYtqZ5wjUCFh5KB/view) |
@@ -187,10 +187,10 @@
 | [全訳 漢辞海 第五版](https://www.monokakido.jp/ja/dictionaries/kanjikai5/index.html) | 汉和辞典，面向高中生到中国研究者 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/kanjikai5/index.html) / [MarvNC](https://drive.google.com/file/d/14KlwuP5RGEbBwIPOlWgZmo0_dFJ-cO3f/view) |
 | [漢検漢字辞典 第二版](https://www.monokakido.jp/ja/dictionaries/kankenkj2/index.html) | 日本汉字能力检定（汉检）官方汉字辞典，标注检定级别 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/kankenkj2/index.html) / [MarvNC](https://drive.google.com/file/d/14x2eu7BRWhM6j2Vun_o25Y59cl6m8WkP/view) |
 | [旺文社漢字典 第四版](https://www.monokakido.jp/ja/dictionaries/kjt/index.html) / [角川新字源 改訂新版](https://www.monokakido.jp/ja/dictionaries/shinjigen2/index.html) / 漢字源 | 汉和词典：旺文社漢字典偏汉文学习，角川新字源偏权威汉和；漢字源见社区库 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/index.html) / MarvNC（[旺文社漢字典](https://drive.google.com/file/d/1h63AK5OTmnyeKrOUTzahUbJYnrwxvFj-/view)、[新字源](https://drive.google.com/file/d/1ph1JLy-OsdPnilbfEH-zsR-bbFvAvkqi/view)、[漢字源](https://drive.google.com/file/d/12hYTwdRVVK95dWNFxCJWd1Ph1CuqpW6S/view)） / [Shoui](https://drive.google.com/file/d/1NkGQFIP5rgS7ClLjU-4dK2kswJnHkgW5/view)（漢字源） |
-| Kanjipedia 同訓異義 | 同训异义辨析：读音相同的不同汉字该怎么区分 | [MediaFire](https://www.mediafire.com/file/ltnvo3f5ipmr289/%E6%BC%A2%E5%AD%97%E3%83%9A%E3%83%87%E3%82%A3%E3%82%A2%E5%90%8C%E8%A8%93%E7%95%B0%E7%BE%A9.zip/file) |
+| Kanjipedia 同訓異義 | 同训异义辨析，用于区分读音相同但汉字写法不同的词语 | [MediaFire](https://www.mediafire.com/file/ltnvo3f5ipmr289/%E6%BC%A2%E5%AD%97%E3%83%9A%E3%83%87%E3%82%A3%E3%82%A2%E5%90%8C%E8%A8%93%E7%95%B0%E7%BE%A9.zip/file) |
 | [漢詩創作のための詩語集](https://www.monokakido.jp/ja/dictionaries/shigoshu/index.html) | 汉诗创作用的诗语集 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/shigoshu/index.html) |
-| TISMKANJI / TENKANJI | 汉字资料 | [MarvNC](https://drive.google.com/file/d/11-jCAT81sN4R0WAF5Z3HRznmBL_ys8VJ/view)（TISMKANJI） / [Shoui](https://drive.google.com/file/d/1ILaeoUGJfaovCqwTDTez5ip3Tw22oqwY/view)（TISMKANJI） / [uchagikun](https://drive.google.com/file/d/1uGZTPu6DGqMizuJ9iCNSBRQa_hRO-7Kq/view)（TENKANJI） |
-| 漢字林 / kanjiDictCOPE | 汉字资料 | [Shoui](https://drive.google.com/file/d/1MDvstl2DC0qqfiWHNNpUIr5oTunkx7qo/view)（kanjiDictCOPE） / [MarvNC](https://drive.google.com/file/d/14EDBgJp-dm_zs5QbMqbMbx94_2TnvALZ/view)（漢字林） |
+| TISMKANJI / TENKANJI | 社区整理的汉字参考资料 | [MarvNC](https://drive.google.com/file/d/11-jCAT81sN4R0WAF5Z3HRznmBL_ys8VJ/view)（TISMKANJI） / [Shoui](https://drive.google.com/file/d/1ILaeoUGJfaovCqwTDTez5ip3Tw22oqwY/view)（TISMKANJI） / [uchagikun](https://drive.google.com/file/d/1uGZTPu6DGqMizuJ9iCNSBRQa_hRO-7Kq/view)（TENKANJI） |
+| 漢字林 / kanjiDictCOPE | 汉字辞典与检索参考资料 | [Shoui](https://drive.google.com/file/d/1MDvstl2DC0qqfiWHNNpUIr5oTunkx7qo/view)（kanjiDictCOPE） / [MarvNC](https://drive.google.com/file/d/14EDBgJp-dm_zs5QbMqbMbx94_2TnvALZ/view)（漢字林） |
 | mozc Kanji Variants | 异体字、旧字体、俗字、正字等字形关系 | [MarvNC](https://drive.google.com/file/d/13jkl2aYOsfYkp2eeGP1vsgHIBcOuxFti/view) / [Shoui](https://drive.google.com/file/d/1MRh9L1vOvU4cGGqTsqpTdU0qIsf9v4vg/view) |
 | jitai | 字体与异体字资料 | [MarvNC](https://drive.google.com/file/d/13eYupcpAik2U7I9--ZNit3_gjW8of1BL/view) / [Shoui](https://drive.google.com/file/d/18zNPB2tRzilqngZn_IJfwtYr0LynV62w/view) |
 | Aozora / Innocent / Wikipedia / JPDB Kanji Frequency | 多种语料的汉字出现频率 | MarvNC（[Aozora](https://drive.google.com/file/d/13cN8-dCPKNm-CrR9qFOfD5xmlYq2UNyr/view)、[Innocent](https://drive.google.com/file/d/13kE6p-TrnPWX3gSlDthQUDP_U1iudI46/view)、[Wikipedia](https://drive.google.com/file/d/13TGC_yMnQ2-ebjh9hItJlODEOJWEpEYv/view)、[JPDB](https://drive.google.com/file/d/13ey69X6Kj3VDG9c1dSkgs8UaPFwJd95i/view)） |
@@ -201,48 +201,48 @@
 
 ### 开源词典包（推荐起步）
 
-[English Yomitan 词典包](https://github.com/W1ght/english-yomitan)：面向中文母语者整理的开源英语词典，Yomitan 和 Fushi 都能直接导入；在 [Releases](https://github.com/W1ght/english-yomitan/releases/latest) 下载 zip，无需解压。下面两张表中 W1ght 制作的词典，也可以从 [Google Drive 合集](https://drive.google.com/drive/folders/1ucvvalYgDn5AegyNVA6SxmdQCInIAYF9) 一次性下载。
+[English Yomitan 词典包](https://github.com/W1ght/english-yomitan)：面向中文母语者整理的开源英语词典，Yomitan 和 Fushi 都能直接导入；在 [Releases](https://github.com/W1ght/english-yomitan/releases/latest) 下载 zip，无需解压。本节中 W1ght 制作与修订的词典，也可以从 [Google Drive 合集](https://drive.google.com/drive/folders/1ucvvalYgDn5AegyNVA6SxmdQCInIAYF9) 一次性打包下载。
 
 | 文件 | 类型 | 说明 |
 |---|---|---|
-| `ecdict-en-zh.zip` | 英汉 | ECDICT 简明英汉，约 78 万条；含音标、分词性中文释义和词形变化，柯林斯星级、牛津 3000、考试范围做成标签 |
-| `wty-en-zh-cleaned.zip` / `wty-en-en-cleaned.zip` | 英汉 / 英英 | 维基词典清理版，删掉 running → rin、better → bettor 这类噪声跳转，保留常规屈折形 |
-| `freq-wordfreq.zip` | 词频 | 多源合成的综合常用度，只装一本词频就选它 |
+| `ecdict-en-zh.zip` | 英汉 | ECDICT 简明英汉，约 78 万条；含音标、分词性中文释义与词形变化，并将柯林斯星级、牛津 3000 与考试范围整理为标签 |
+| `wty-en-zh-cleaned.zip` / `wty-en-en-cleaned.zip` | 英汉 / 英英 | 维基词典清理版，剔除了 running → rin、better → bettor 这类噪声跳转，仅保留常规屈折变化 |
+| `freq-wordfreq.zip` | 词频 | 多源合成的综合常用度词频，若只装一本词频首选它 |
 | `freq-opensubtitles2018.zip` / `freq-subtlexuk.zip` / `freq-subtlexus.zip` | 词频 | 影视字幕口语词频（综合 / 英式 / 美式） |
-| `freq-bnc.zip` / `freq-google-books.zip` / `freq-google-web.zip` / `freq-brown.zip` | 词频 | 书面、网页语料词频；其中 Ken 版修掉了 Excel 日期、残片和噪声词 |
+| `freq-bnc.zip` / `freq-google-books.zip` / `freq-google-web.zip` / `freq-brown.zip` | 词频 | 书面与网页语料词频；其中 Ken 修订版清理了 Excel 日期错误、残片与噪声词 |
 | `freq-phrases.zip` | 短语词频 | 8.7 万个习语、固定搭配、短语动词在 Google 图书中的频率 |
 | `level-exam.zip` | 分级 | 中考、高考、四六级、考研、雅思、托福、GRE 词表标签 |
 | `level-ngsl.zip` | 分级 | NGSL 核心词及 NAWL、TSL、BSL 词表 |
-| `ipa-en.zip` | 读音 | 英音 / 美音 IPA，英美不同时都列出 |
+| `ipa-en.zip` | 读音 | 英音 / 美音 IPA，英美发音不同时会同时列出 |
 
 推荐组合：
 
 - **词频**：各取一本——综合 wordfreq、口语 OpenSubtitles2018、书面 BNC 或 Google 图书、短语 freq-phrases，再加考试分级。
-- **释义**：按「LDOCE5++（下表，首选）→ OALD10 → ECDICT / wty-en-zh → wty-en-en」排列；wty-en-en 收词最全但最啰嗦，放最后兜底。
-- **第二本英汉双解**：柯林斯高阶英汉双解（下表），释义用完整句子写成，带 CEFR 和句型。
-- **写作**：Oxford Collocations Dictionary 查搭配，Oxford Learner's Thesaurus 辨近义词，语法拿不准查 Practical English Usage。
-- **短语与兜底**：短语查得多就加牛津短语动词词典（下表）；学习型词典查不到的词，用韦氏完整版（Merriam-Webster Unabridged）或 Collins English Dictionary 兜底；偏美式可再加韦氏高阶英汉双解。韦氏大学词典目前只有 MDX 版，见下表。
-- **设置**：英语短语较长，建议把扫描长度从默认的 16 调到 32。
+- **释义排序**：按「LDOCE5++（下表，首选）→ 柯林斯高阶英汉双解 / OALD10 → ECDICT / wty-en-zh → wty-en-en」排列；wty-en-en 收词最全但篇幅较长，放最后兜底。
+- **第二本双解怎么选**：偏好完整句式释义、CEFR 等级与句型提示选柯林斯高阶英汉双解；看重丰富例句与搭配、词源专栏选 OALD10；偏美式表达则可再加韦氏高阶英汉双解。
+- **写作与辨析**：Oxford Collocations Dictionary 查搭配，Oxford Learner's Thesaurus 辨近义词，语法与易错用法查 Practical English Usage。
+- **短语与兜底**：常查短语动词可加装牛津短语动词词典（下表）；学习型词典查不到的生僻词或习语，用韦氏完整版（Merriam-Webster Unabridged，偏美式）或 Collins English Dictionary（偏英式）兜底。韦氏大学词典目前仅有 MDX 版，见下表。
+- **设置建议**：英语短语通常较长，建议将扫描长度（Scan length）从默认的 16 调大至 32。
 
 ### 英英 / 英汉 / 其他来源
 
 | 词典 | 类型 | 说明 | 获取 |
 |---|---|---|---|
-| **LDOCE5++（首选）** | 英汉 / 英英 | 朗文当代高级英语辞典第 5 版增强版，由 zitons 从 FreeMdict 的 LDOCE5++ V2.15 En-Cn 转换。释义用词限定在 2000 词以内，最好懂；带英美音标、●●● 核心词等级、S/W 口语 / 书面频次、语法框和词形变化，交叉引用可点击，可按自带词频排序；义项和例句用原生列表，导入 Anki 不带样式表也保留层级。分**英汉双解**和**纯英文**两版，各有标准和紧凑排版（紧凑版例句与译文同行），任选一本 | zitons（[英汉双解](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/download/v2026.10.19/LDOCE5pp_Yomitan_2026.10.19.zip)、[双解紧凑](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/download/v2026.10.19/LDOCE5pp_Yomitan_2026.10.19_compact.zip)、[纯英文](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/download/v2026.10.19/LDOCE5pp_Yomitan_2026.10.19_EN.zip)、[纯英文紧凑](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/download/v2026.10.19/LDOCE5pp_Yomitan_2026.10.19_compact_EN.zip)；v2026.10.19，新版本见 [Releases](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/latest)） |
-| **OALD10** | 英汉 / 英英 | 牛津高阶第 10 版，用 [shoujocyber 的转换脚本](https://github.com/shoujocyber/OALD10-Yomitan-Converter)从 FreeMdict 的 OALDPEX 转出，保留搭配、词源、近义辨析等专栏，交叉引用可点击。分**标准双解**（英文释义加中文翻译）、**沉浸版**（正文纯英文，仅语法标签和导航保留中文）、**全英版**（不含中文）三版，任选一本；适合配合 LDOCE5++ 作第二本释义，例句和专栏更丰富。成品只发在 Google Drive（GitHub Releases 没有附件），zip 无需解压直接导入 | shoujocyber（[标准双解](https://drive.google.com/file/d/1NhRrMl398okQ3wBm8hHp_CFWdYZIlSqM/view)、[沉浸版](https://drive.google.com/file/d/138zjDLrFKuhTSTZx-iNBM2zho3Hs0ZGt/view)、[全英版](https://drive.google.com/file/d/1mLyzyAzlAQ_wBVM3QzWN2-nI-e1hGXy7/view)；V3.3.0，新版本见 [Releases](https://github.com/shoujocyber/OALD10-Yomitan-Converter/releases/latest)） |
-| OALD（Seth 版） | 英英 | Seth 制作的较早版牛津高阶转换；已装上面的 OALD10 就不必再装 | [MarvNC](https://github.com/MarvNC/yomichan-dictionaries/files/14957647/oald-release-yomitan.zip) |
-| Merriam-Webster Unabridged | 英英 | 韦氏完整版（网页版 2024.07 MDX 转换），美式英语，收词、短语和习语远多于学习型词典，适合给 LDOCE5++ / OALD10 兜底。每个同形词单独成条，保留义项层级、尖括号例句和引文出处，词源和相关词默认折叠；清除了网页标签页、发音按钮、押韵词等残留，并去掉原 MDX 每页重复附带的词条。`takes`、`gave` 等变形和词条内的派生短语（`beat about the bush`）都能直接查到。约 53 MB，深浅主题自适应 | W1ght（[下载](https://github.com/W1ght/mw-unabridged-yomitan/releases/latest/download/mw-unabridged-yomitan.zip)；新版本见 [Releases](https://github.com/W1ght/mw-unabridged-yomitan/releases/latest)） |
-| **韦氏高阶英汉双解** | 英汉 | 韦氏高阶学习词典（*Merriam-Webster's Advanced Learner's English Dictionary*）英汉双解，由 FreeMdict 的 v3.1.3 MDX 转换，释义浅显，偏美式。清除了原网页的导航、手机版重复内容、收藏和发音按钮；短语动词和习语单独成条，原词头下改为可点击的短语目录；`give up`、`gave it up`、`beating around the bush` 都能直接查到。沿用韦氏官网配色，深浅主题自适应 | W1ght（[下载](https://github.com/W1ght/mw-advanced-learners-yomitan/releases/latest/download/mw-advanced-learners-en-zh-yomitan.zip)；新版本见 [Releases](https://github.com/W1ght/mw-advanced-learners-yomitan/releases/latest)）；另有 MDX 版 [MALDPE](https://forum.freemdict.com/t/topic/25795)（约 9.1 万词头，作者在欧路词典上测试） |
-| 韦氏大学词典 第 11 版（Collegiate） | 英英 MDX | 面向母语者，比学习型词典难、比完整版精简，短语和习语覆盖好。只有 MDX 版，需在支持 MDX 的查词工具中使用；分普通版和带图片、发音的 Pic&Sound 版（mdd 约 214 MB） | [FreeMdict 下载目录](https://downloads.freemdict.com/Recommend/Collections/Merriam-Webster/) |
-| **牛津短语动词词典 第 2 版** | 英汉 | *Oxford Phrasal Verbs Dictionary* 第 2 版英汉双解，专查短语动词，由 FreeMdict 的重构版 MDX 转换。每个短语动词单独成条，划选 `put up with` 直接显示对应释义；sb / sth 占位、斜杠和括号写法都展开成原文中可查的形式，`putting it off`、`came across`、`gave up` 等变形也能命中；`put`、`get` 等动词词头只保留音标、习语和可点击的短语目录。保留双语例句、同义词、语法框和 KEY（最常用）标记，深浅主题自适应 | W1ght（[下载](https://github.com/W1ght/oxford-phrasal-verbs-yomitan/releases/latest/download/oxford-phrasal-verbs-2nd-yomitan.zip)；新版本见 [Releases](https://github.com/W1ght/oxford-phrasal-verbs-yomitan/releases/latest)；源 MDX 见 [FreeMdict 帖子](https://forum.freemdict.com/t/topic/44856)） |
+| **LDOCE5++（首选）** | 英汉 / 英英 | 朗文当代高级英语辞典第 5 版增强版，由 zitons 从 FreeMdict 的 LDOCE5++ V2.15 En-Cn 转换。释义用词限定在 2000 词以内，通俗易懂；带英美音标、●●● 核心词等级、S/W 口语 / 书面频次、语法框和词形变化，交叉引用可点击，可按自带词频排序；义项和例句使用原生列表，导入 Anki 不带样式表也能保留层级。分**英汉双解**和**纯英文**两版，各有标准和紧凑排版（紧凑版例句与译文同行），按需任选其一 | zitons（[英汉双解](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/download/v2026.10.19/LDOCE5pp_Yomitan_2026.10.19.zip)、[双解紧凑](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/download/v2026.10.19/LDOCE5pp_Yomitan_2026.10.19_compact.zip)、[纯英文](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/download/v2026.10.19/LDOCE5pp_Yomitan_2026.10.19_EN.zip)、[纯英文紧凑](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/download/v2026.10.19/LDOCE5pp_Yomitan_2026.10.19_compact_EN.zip)；v2026.10.19，新版本见 [Releases](https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/releases/latest)） |
+| **OALD10** | 英汉 / 英英 | 牛津高阶第 10 版，用 [shoujocyber 的转换脚本](https://github.com/shoujocyber/OALD10-Yomitan-Converter)从 FreeMdict 的 OALDPEX 转出，保留搭配、词源、近义辨析等专栏，交叉引用可点击。分**标准双解**（英文释义加中文翻译）、**沉浸版**（正文纯英文，仅语法标签和导航保留中文）、**全英版**（不含中文）三版，按需任选其一；适合配合 LDOCE5++ 作第二本释义，例句与专栏更丰富。成品仅发布在 Google Drive（GitHub Releases 不含附件），zip 无需解压直接导入 | shoujocyber（[标准双解](https://drive.google.com/file/d/1NhRrMl398okQ3wBm8hHp_CFWdYZIlSqM/view)、[沉浸版](https://drive.google.com/file/d/138zjDLrFKuhTSTZx-iNBM2zho3Hs0ZGt/view)、[全英版](https://drive.google.com/file/d/1mLyzyAzlAQ_wBVM3QzWN2-nI-e1hGXy7/view)；V3.3.0，新版本见 [Releases](https://github.com/shoujocyber/OALD10-Yomitan-Converter/releases/latest)） |
+| OALD（Seth 版） | 英英 | Seth 制作的较早版牛津高阶转换；若已安装上方的 OALD10 则无需重复安装 | [MarvNC](https://github.com/MarvNC/yomichan-dictionaries/files/14957647/oald-release-yomitan.zip) |
+| Merriam-Webster Unabridged | 英英 | 韦氏完整版（网页版 2024.07 MDX 转换），美式英语，收词、短语和习语远多于学习型词典，适合给 LDOCE5++ / OALD10 兜底。每个同形词单独成条，保留义项层级、尖括号例句和引文出处，词源和相关词默认折叠；已清除网页标签页、发音按钮、押韵词等残留及原 MDX 重复附带的词条。`takes`、`gave` 等变形和词条内的派生短语（`beat about the bush`）均可直接查到。约 53 MB，深浅主题自适应 | W1ght（[下载](https://github.com/W1ght/mw-unabridged-yomitan/releases/latest/download/mw-unabridged-yomitan.zip)；新版本见 [Releases](https://github.com/W1ght/mw-unabridged-yomitan/releases/latest)） |
+| **韦氏高阶英汉双解** | 英汉 | 韦氏高阶学习词典（*Merriam-Webster's Advanced Learner's English Dictionary*）英汉双解，由 FreeMdict 的 v3.1.3 MDX 转换，释义浅显，偏美式。已清除原网页的导航、手机版重复内容、收藏和发音按钮；短语动词和习语单独成条，原词头下改为可点击的短语目录；`give up`、`gave it up`、`beating around the bush` 均可直接查到。沿用韦氏官网配色，深浅主题自适应 | W1ght（[下载](https://github.com/W1ght/mw-advanced-learners-yomitan/releases/latest/download/mw-advanced-learners-en-zh-yomitan.zip)；新版本见 [Releases](https://github.com/W1ght/mw-advanced-learners-yomitan/releases/latest)）；另有 MDX 版 [MALDPE](https://forum.freemdict.com/t/topic/25795)（约 9.1 万词头，作者在欧路词典上测试） |
+| 韦氏大学词典 第 11 版（Collegiate） | 英英 MDX | 面向母语者的案头词典，难度高于学习型词典、体量精简于完整版，短语与习语覆盖出色。目前仅有 MDX 版，需在支持 MDX 的查词工具中使用；分普通版和带图片、发音的 Pic&Sound 版（mdd 约 214 MB） | [FreeMdict 下载目录](https://downloads.freemdict.com/Recommend/Collections/Merriam-Webster/) |
+| **牛津短语动词词典 第 2 版** | 英汉 | *Oxford Phrasal Verbs Dictionary* 第 2 版英汉双解，专查短语动词，由 FreeMdict 的重构版 MDX 转换。每个短语动词单独成条，查询 `put up with` 直接显示对应释义；sb / sth 占位、斜杠与括号写法均展开为原文中可查的形式，`putting it off`、`came across`、`gave up` 等变形也能命中；`put`、`get` 等动词词头仅保留音标、习语和可点击的短语目录。保留双语例句、同义词、语法框和 KEY（最常用）标记，深浅主题自适应 | W1ght（[下载](https://github.com/W1ght/oxford-phrasal-verbs-yomitan/releases/latest/download/oxford-phrasal-verbs-2nd-yomitan.zip)；新版本见 [Releases](https://github.com/W1ght/oxford-phrasal-verbs-yomitan/releases/latest)；源 MDX 见 [FreeMdict 帖子](https://forum.freemdict.com/t/topic/44856)） |
 | **柯林斯高阶英汉双解** | 英汉 | *Collins COBUILD Advanced Learner's English-Chinese Dictionary*，从物书堂 App 数据重新转换，比网上流传的第 8 版双解更新：增加了 CEFR 等级、句型（`[V n]`）和同类词框，例句全部附中文翻译。释义用完整句子写成（If you abandon a place…），本身就是用法说明。`abandon ship` 这类 PHRASE 义项和派生词按物书堂的搜索索引单独成条。沿用物书堂原版排版，深浅主题自适应，约 15 MB | W1ght（[下载](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/cobuild-advanced-en-zh.zip)；说明见 [monokakido-yomitan](https://github.com/W1ght/monokakido-yomitan)） |
-| Collins English Dictionary 2024 | 英英 / 同义词 | *Collins English Dictionary with Thesaurus* 2024，英式英语大词典，20 万以上词条，附同义词词库；从物书堂 App 数据重新转换。`abandonment` 这类词条内的派生词、`abandon ship` 这类习语都能直接定位到所在段落。与韦氏完整版一样适合兜底，偏英式，约 33 MB | W1ght（[下载](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/collins-english-dictionary-2024.zip)） |
+| Collins English Dictionary 2024 | 英英 / 同义词 | *Collins English Dictionary with Thesaurus* 2024，英式英语大词典，20 万以上词条，附同义词词库；从物书堂 App 数据重新转换。`abandonment` 这类词条内的派生词、`abandon ship` 这类习语均可直接定位到所在段落。与韦氏完整版一样适合兜底，偏英式，约 33 MB | W1ght（[下载](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/collins-english-dictionary-2024.zip)） |
 | **Oxford Collocations Dictionary** | 英英搭配 | 牛津搭配词典，按词性和搭配类型分组列出常与该词连用的词，并配例句（`make / reach / take a decision`），适合写作和口语造句。从物书堂 App 数据重新转换，约 5 MB | W1ght（[下载](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/oxford-collocations-dictionary.zip)） |
 | Oxford Learner's Thesaurus | 近义词辨析 | 牛津学习者近义词词典，每组近义词一个词条（如 `stop¹ verb`），含共同释义、句型搭配和组内逐词辨析；查组内任一成员（`abandon`、`a bit much`）会列出它所在的全部组。从物书堂 App 数据重新转换，约 4 MB | W1ght（[下载](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/oxford-learners-thesaurus.zip)） |
 | Practical English Usage（第 4 版） | 语法 / 用法 | Michael Swan 的语法与易错用法参考书。按书后索引查词，`since`、`used to`、`each` 直接跳到对应小节，带小节标题和返回主题的链接。从物书堂 App 数据重新转换，约 2 MB | W1ght（[下载](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/practical-english-usage-4.zip)） |
-| LDOCE5++ / OALD10 等修订版 | 英汉 / 英英 / 英和 / 分级 | 上面 LDOCE5++、OALD10（双解 / 沉浸版）以及 ライトハウス英和第 7 版、研究社新英和大辞典第 6 版的 Fushi 修订版：补全词形还原规则（`abandoned`、`took off` 等变形能还原到词头）、修复损坏的词头、清理残留 HTML；另附 OALD 分级（Oxford 3000/5000、CEFR、OPAL）和 COCA 6 万词词频 | W1ght（[Releases](https://github.com/W1ght/english-yomitan-commercial/releases/latest)；文件说明见 [README](https://github.com/W1ght/english-yomitan-commercial)） |
+| LDOCE5++ / OALD10 等修订版 | 英汉 / 英英 / 英和 / 分级 | 上方 LDOCE5++、OALD10（双解 / 沉浸版）以及 ライトハウス英和第 7 版、研究社新英和大辞典第 6 版的 Fushi 修订版：补全词形还原规则（`abandoned`、`took off` 等变形可还原到词头）、修复损坏词头、清理残留 HTML；另附 OALD 分级（Oxford 3000/5000、CEFR、OPAL）与 COCA 6 万词词频 | W1ght（[Releases](https://github.com/W1ght/english-yomitan-commercial/releases/latest)；文件说明见 [README](https://github.com/W1ght/english-yomitan-commercial)） |
 | Umbrella 英英合集 | 英英 / 词频 | Macmillan、New Oxford American、Cambridge、Longman、Wordset 等英英词典及 FLT 词频 | [Umbrella](https://drive.google.com/drive/folders/1APj14ap2yMv0WZvSCEGJq9jfMUpZy6Ao) |
-| Kaikki / Wiktionary English | 英英 / 英汉 | wty 原版，覆盖词形、词源、派生词和多个义项；噪声跳转较多，建议改用上面的清理版 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
+| Kaikki / Wiktionary English | 英英 / 英汉 | wty 原版，覆盖词形、词源、派生词和多个义项；因噪声跳转较多，建议优先使用上方的清理版 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
 | ejdict | 英和 | 轻量开源英和词典 | 社区转换 |
 | Apple EN-JA / EN-PT / EN-RU | 双语 | 从 Apple Dictionary 转换，英日、英葡、英俄方向按文件名区分 | Discord / [Proton](https://drive.proton.me/urls/XZRWCKDM54#Bnq28tvMixEm) / 社区转换 |
 | 其他英语词频 | 词频 | COCA、CC100、Leipzig 等英语语料的词频 | Umbrella（[FLT](https://drive.google.com/file/d/1hpeA4Q-XKC6gcr_ovtMTlLn4ZjMbWVj3/view)、[yzk](https://drive.google.com/file/d/1ZStlY35mi3hq9yd-iS2WFLeXGbRo5A8W/view)） / [Proton](https://drive.proton.me/urls/X00PZRWG0R#O4eczudoY4Rn)（OpenSubtitles） / [Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries) / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) |
@@ -253,7 +253,7 @@
 |---|---|---|---|
 | [ウィズダム英和・和英辞典（第4版／第3版）](https://www.monokakido.jp/ja/dictionaries/wisdom3/index.html) | 英和・和英 | 学习型英和・和英，重视语法、句型搭配和自然表达 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/wisdom3/index.html) |
 | [ジーニアス英和・和英辞典（第6版／第3版）](https://www.monokakido.jp/ja/dictionaries/g6/index.html) | 英和・和英 | 经典学习型英和・和英，适合日语母语者系统学英语 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/g6/index.html) |
-| [オーレックス英和・和英辞典（第3版／第2版）](https://www.monokakido.jp/ja/dictionaries/olex3/index.html) | 英和・和英 | 学习型辞典，面向高中到大学入试，兼顾写作和英语输出 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/olex3/index.html) |
+| [オーレックス英和・和英辞典（第3版／第2版）](https://www.monokakido.jp/ja/dictionaries/olex3/index.html) | 英和・和英 | 学习型辞典，面向高中至大学升学考试，兼顾写作和英语输出 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/olex3/index.html) |
 | [ライトハウス英和辞典（第7版）](https://www.monokakido.jp/ja/dictionaries/lh7/index.html) | 英和 | 学习型英和，强调英语输出、语法和句型搭配 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/lh7/index.html) / [Caoimhe](https://drive.proton.me/urls/GH0GV6DMEC#RP55zc2DL8vD) / [W1ght 修订版](https://github.com/W1ght/english-yomitan-commercial/releases/latest) |
 | [コンパスローズ英和辞典](https://www.monokakido.jp/ja/dictionaries/kcej/index.html) | 英和 | 学习型英和，侧重阅读和用法理解 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/kcej/index.html) |
 | [コンパスローズ和英ライティング辞典](https://www.monokakido.jp/ja/dictionaries/crje/index.html) | 和英写作 | 和英写作与表达模板辞典，适合造句和英文写作 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/crje/index.html) |
@@ -267,19 +267,19 @@
 | [オックスフォード現代英英辞典（第10版）](https://www.monokakido.jp/ja/dictionaries/oald10/index.html) | 英英 | 牛津高阶（OALD）英英版，适合中高级英语学习者 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/oald10/index.html) |
 | [オックスフォード現代英英和辞典（第10版）](https://www.monokakido.jp/ja/dictionaries/oalejd/index.html) | 英英和 | OALD 加日语译文，适合从英和过渡到英英 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/oalejd/index.html) |
 | [オックスフォード アカデミック英英辞典](https://www.monokakido.jp/ja/dictionaries/oldae/index.html) | 学术英英 | 面向学术阅读和写作的英英辞典 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/oldae/index.html) |
-| [Oxford Learner’s Thesaurus](https://www.monokakido.jp/ja/dictionaries/olt/index.html) | 英英类语 | 学习者用英英近义词词典，适合辨析近义词 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/olt/index.html) / [W1ght Yomitan 版](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/oxford-learners-thesaurus.zip) |
+| [Oxford Learner's Thesaurus](https://www.monokakido.jp/ja/dictionaries/olt/index.html) | 英英类语 | 学习者用英英近义词词典，适合辨析近义词 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/olt/index.html) / [W1ght Yomitan 版](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/oxford-learners-thesaurus.zip) |
 | [Oxford Collocations Dictionary](https://www.monokakido.jp/ja/dictionaries/ocd/index.html) | 英英搭配 | 英语搭配词典，查自然搭配和写作用语 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/ocd/index.html) / [W1ght Yomitan 版](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/oxford-collocations-dictionary.zip) |
-| [Practical English Usage](https://www.monokakido.jp/ja/dictionaries/peu4/index.html) | 语法・用法 | 英语语法和易错用法参考书 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/peu4/index.html) / [W1ght Yomitan 版](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/practical-english-usage-4.zip) |
-| [Collins English Dictionary with Thesaurus 2024](https://www.monokakido.jp/ja/dictionaries/ced24/index.html) | 英英・类语 | 大型英英词典附同义词词库，20 万以上词条 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/ced24/index.html) / [W1ght Yomitan 版](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/collins-english-dictionary-2024.zip) |
+| [Practical English Usage](https://www.monokakido.jp/ja/dictionaries/peu4/index.html) | 语法 / 用法 | 英语语法和易错用法参考书 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/peu4/index.html) / [W1ght Yomitan 版](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/practical-english-usage-4.zip) |
+| [Collins English Dictionary with Thesaurus 2024](https://www.monokakido.jp/ja/dictionaries/ced24/index.html) | 英英 / 类语 | 大型英英词典附同义词词库，20 万以上词条 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/ced24/index.html) / [W1ght Yomitan 版](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/collins-english-dictionary-2024.zip) |
 | [コウビルド英英辞典（第10版）](https://www.monokakido.jp/ja/dictionaries/ccab23/index.html) | 英英 | COBUILD 高级学习型英英，释义句式自然 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/ccab23/index.html) |
 | [コウビルド英英辞典（米語版 第3版）](https://www.monokakido.jp/ja/dictionaries/ccaa23/index.html) | 英英 | COBUILD 美语版高级学习型英英 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/ccaa23/index.html) |
 | [コウビルド英英和辞典（米語版 2023）](https://www.monokakido.jp/ja/dictionaries/ccaj23/index.html) | 英英和 | 面向日语使用者的 COBUILD 英英和辞典 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/ccaj23/index.html) |
 | [コウビルド中級英英辞典（第5版）](https://www.monokakido.jp/ja/dictionaries/ccib23/index.html) / [初級英英辞典（第4版）](https://www.monokakido.jp/ja/dictionaries/ccpb23/index.html) | 英英 | COBUILD 中级、初级学习型英英 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/index.html) |
-| [研究社 新編英和活用大辞典](https://www.monokakido.jp/ja/dictionaries/kec/index.html) | 英语活用・搭配 | 收录 38 万用例，按搭配和句型查自然表达 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/kec/index.html) |
+| [研究社 新編英和活用大辞典](https://www.monokakido.jp/ja/dictionaries/kec/index.html) | 搭配 / 活用 | 收录 38 万用例，按搭配和句型查自然表达 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/kec/index.html) |
 | [三省堂 クラウン英語イディオム辞典](https://www.monokakido.jp/ja/dictionaries/scid/index.html) / [句動詞辞典](https://www.monokakido.jp/ja/dictionaries/scpv/index.html) | 习语 / 短语动词 | 英语习语和短语动词专题辞典 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/index.html) |
 | [小学館 オックスフォード 英語類語辞典](https://www.monokakido.jp/ja/dictionaries/soejt/index.html) | 类语 | 日语讲解的牛津英语近义词辞典 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/soejt/index.html) / [Caoimhe](https://drive.proton.me/urls/GH0GV6DMEC#RP55zc2DL8vD) |
 | [小学館 オックスフォード 英語コロケーション辞典](https://www.monokakido.jp/ja/dictionaries/soejcd/index.html) | 搭配 | 日语讲解的牛津英语搭配辞典 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/soejcd/index.html) |
-| [研究社 英語の数量表現辞典](https://www.monokakido.jp/ja/dictionaries/gqe/index.html) | 用法・表达 | 数量表达主题辞典，可从日语或主题查英语表达 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/gqe/index.html) |
+| [研究社 英語の数量表現辞典](https://www.monokakido.jp/ja/dictionaries/gqe/index.html) | 用法 / 表达 | 数量表达主题辞典，可从日语或主题查英语表达 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/gqe/index.html) |
 | 研究社 新英和中辞典 第6版 | 英和 | 中型英和辞典，FreeMdict 论坛有社区转换版 | <https://forum.freemdict.com/t/topic/7919> |
 | プログレッシブ英和中辞典 第5版 | 英和 | 中型英和辞典，社区版由 LogoVista 来源转换 | Discord |
 | Apple EN-JA | 英和 | 从 Apple Dictionary 转换的英和词典 | Discord / 社区转换 |
@@ -292,7 +292,7 @@
 
 | 词典 | 说明 | 获取 |
 |---|---|---|
-| KRDICT 韩中（KO-ZH KRDICT） | 首选。韩国国立国语院《한국어기초사전》（韩国语学习词典）的简体中文版，55,135 个词头，中文释义由国立国语院官方提供；分带例句和不带例句（`no examples`）两个包。v2（2026-12-03）新增的「名词 + 助词缩约」还原需等 Yomitan 后续版本才生效 | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases/latest)（文件名 `KO-ZH.KRDICT`） |
+| KRDICT 韩中（KO-ZH KRDICT） | 首选；韩国国立国语院《한국어기초사전》（韩国语学习词典）的简体中文版，55,135 个词头，中文释义由国立国语院官方提供；分带例句和不带例句（`no examples`）两个包。v2（2026-12-03）新增的「名词 + 助词缩约」还原需等 Yomitan 后续版本才生效 | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases/latest)（文件名 `KO-ZH.KRDICT`） |
 | kty-ko-zh | 来自中文维基词典的韩语词条，开源免费；体量较小、覆盖有限，适合作为补充词典 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/>（源语言 Korean、目标语言 Chinese） |
 
 ### 其他韩语词典
@@ -304,11 +304,11 @@
 | OPENDICT | 韩国国立国语院的开放式单语词典（우리말샘） | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases) |
 | STDICT / 표준국어대사전 | 韩国国立国语院《标准国语大辞典》，韩语单语 | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases) |
 | KRDICT / 한국어기초사전 | 单语或双语的基础韩语词典；Lyroxide 版有单语版和中、英、日等 11 种外语释义版 | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases) / [jarjumarvin](https://github.com/jarjumarvin/yomichan_krdict) / Shoui（[KO-KO](https://drive.google.com/file/d/1LTP_p0s6z4qxlLk6tfKMkYvJn4E9aZbe/view)、[KO-EN](https://drive.google.com/file/d/1M-opD4HupRENzO_sbTJPsBnqAwV8jRAE/view)） |
-| Hanja Dictionary | 韩语汉字（Hanja）词典 | [jarjumarvin](https://github.com/jarjumarvin/yomichan_krdict) / [peldas](https://github.com/peldas/yomitan-dicts#korean-english) |
+| Hanja Dictionary | 韩语汉字（Hanja）词典，用于查阅韩语汉字词对应的汉字 | [jarjumarvin](https://github.com/jarjumarvin/yomichan_krdict) / [peldas](https://github.com/peldas/yomitan-dicts#korean-english) |
 | Conjugation Dictionary | 韩语活用词典，可查动词、形容词的变形 | [jarjumarvin](https://github.com/jarjumarvin/yomichan_krdict) |
 | CC100 Korean | 基于 CC100 网页语料的韩语词频 | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases) / [Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries) |
 | JP-KR / KR-JP | 日韩、韩日词典，社区从 FreeMdict 等来源转换 | [FreeMdict](https://forum.freemdict.com) / Discord / Shoui（[KRDICT KR-JP](https://drive.google.com/file/d/1SHha65hWxuKnOIkA8iCQyZf9Ty2-ngJu/view)、[NAVER KR-JP](https://drive.google.com/file/d/1WPv__l--9_0_byqbE211ZRWcIpHvOVlA/view)） |
-| [小学館 韓日・日韓辞典（改訂版）](https://www.monokakido.jp/ja/dictionaries/skj2/index.html) | 韩日・日韩辞典，《朝鮮語辞典》的改订新版 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/skj2/index.html) |
+| [小学館 韓日・日韓辞典（改訂版）](https://www.monokakido.jp/ja/dictionaries/skj2/index.html) | 韩日・日韩双向词典，为《朝鮮語辞典》的改订新版 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/skj2/index.html) |
 
 ---
 
@@ -327,7 +327,7 @@
 | 漢和・漢字 | [全訳 漢辞海 第五版](https://www.monokakido.jp/ja/dictionaries/kanjikai5/index.html) / [旺文社漢字典 第四版](https://www.monokakido.jp/ja/dictionaries/kjt/index.html) / [角川新字源 改訂新版](https://www.monokakido.jp/ja/dictionaries/shinjigen2/index.html) / [漢検漢字辞典 第二版](https://www.monokakido.jp/ja/dictionaries/kankenkj2/index.html) / [漢詩創作のための詩語集](https://www.monokakido.jp/ja/dictionaries/shigoshu/index.html) | 汉和、汉文学习、汉检、汉诗创作 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/index.html) |
 | 専門用語 | [有斐閣法律学小辞典](https://www.monokakido.jp/ja/dictionaries/ydls6/index.html) / [有斐閣法律用語辞典](https://www.monokakido.jp/ja/dictionaries/ydl/index.html) / [有斐閣 現代心理学辞典](https://www.monokakido.jp/ja/dictionaries/ydp/index.html) | 法律学、法律术语、心理学 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/index.html) |
 | 日本語学習 | [日本語文型辞典（英語版）](https://www.monokakido.jp/ja/dictionaries/jgp/index.html) / [日本語文法辞典（基本編）改訂第2版](https://www.monokakido.jp/ja/dictionaries/jgdb/index.html) / [日本語文法辞典（上級編）](https://www.monokakido.jp/ja/dictionaries/jgda/index.html) / [KANJI IN CONTEXT](https://www.monokakido.jp/ja/dictionaries/kic/index.html) | 日语教育：句型、初级 / 高级语法、中高级汉字与词汇 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/index.html) |
-| 英語 | [研究社 新英和大辞典 第6版](https://www.monokakido.jp/ja/dictionaries/knej/index.html) / [オックスフォード英語類語辞典](https://www.monokakido.jp/ja/dictionaries/soejt/index.html) / [ライトハウス英和辞典 第7版](https://www.monokakido.jp/ja/dictionaries/lh7/index.html) | 英和、类语等；详见上方「英语」一章 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/index.html) / [Caoimhe](https://drive.proton.me/urls/GH0GV6DMEC#RP55zc2DL8vD) |
+| 英語 | [研究社 新英和大辞典 第6版](https://www.monokakido.jp/ja/dictionaries/knej/index.html) / [オックスフォード英語類語辞典](https://www.monokakido.jp/ja/dictionaries/soejt/index.html) / [ライトハウス英和辞典 第7版](https://www.monokakido.jp/ja/dictionaries/lh7/index.html) | 此处仅列举部分代表辞典，完整英和与英英清单见上方「英和 / 物书堂」 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/index.html) / [Caoimhe](https://drive.proton.me/urls/GH0GV6DMEC#RP55zc2DL8vD) |
 | 韓国語 | [小学館 韓日・日韓辞典（改訂版）](https://www.monokakido.jp/ja/dictionaries/skj2/index.html) | 韩日・日韩辞典 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/skj2/index.html) |
 | その他 | [プログレッシブ タイ語辞典](https://www.monokakido.jp/ja/dictionaries/thai/index.html) / [研究社 羅和辞典](https://www.monokakido.jp/ja/dictionaries/kelj/index.html) / 仏独伊西葡露各辞典 | 泰语、拉丁语及法、德、意、西、葡、俄等双语辞典 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/index.html) |
 
@@ -358,12 +358,10 @@
 
 | 语言 | 词典 | 获取 |
 |---|---|---|
-| 阿拉伯语 | kty-ar-en；Egyptian/Gulf/MSA/Levantine 等 wty 源语言；深辞海 日本語アラビア語大辞典；Various Language Dictionaries to Arabic | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [kaihouguide](https://drive.google.com/drive/folders/1xe0wTHq9BI08lQdouOBLUrKML1abemB5)（各语言→阿拉伯语） / [Shoui](https://drive.google.com/file/d/1GmyTBNknfaM7H4aPafLsphCZYEvCWq50/view)（深辞海） |
+| 阿拉伯语 | kty-ar-en；Egyptian / Gulf / MSA / Levantine 等 wty 源语言；深辞海 日本語アラビア語大辞典；Various Language Dictionaries to Arabic | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [kaihouguide](https://drive.google.com/drive/folders/1xe0wTHq9BI08lQdouOBLUrKML1abemB5)（各语言→阿拉伯语） / [Shoui](https://drive.google.com/file/d/1GmyTBNknfaM7H4aPafLsphCZYEvCWq50/view)（深辞海） |
 | 波斯语 | kty-fa-en、Babylon Farsi、Dehkhoda/Moein | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / Google Drive |
 | 泰语 | kty-th-en、Thai-Thai、Thai-English、JTDIC Thai-Japanese、Mandarin-Thai、Lexitron | [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / [Proton](https://drive.proton.me/urls/E4AW4RQY1C#1vVfvTgN5kBi) / Discord |
 | 越南语 | kty-vi-en、stardict-vi、star_nhatviet、JaViDic | <https://github.com/dynamotn/stardict-vi> / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) / Discord |
 | 老挝语 | Lao-Lao、Lao-English | [Proton](https://drive.proton.me/urls/MN8VFEQPEM#bRKnaefged8i) |
 | 印尼语 | Indonesian-English；wty 也提供印尼语 | [Kamata954](https://github.com/Kamata954/indonesian-yomichan-dictionary) / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) |
 | 蒙古语 | Japanese-Mongolian 日・モ辞典，分带例句和不带例句两个版本 | [MarvNC](https://github.com/MarvNC/yomichan-dictionaries/raw/master/dl/%5BJP-Mongolian%5D%20Japanese-Mongolian%20%E6%97%A5%E3%83%BB%E3%83%A2%E8%BE%9E%E5%85%B8.zip) |
-
----
