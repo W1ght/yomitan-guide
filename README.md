@@ -4,7 +4,7 @@
 
 内容主要整理自 [MarvNC](https://github.com/MarvNC/yomitan-dictionaries)、[Shoui](https://learnjapanese.moe/resources/#dictionaries)、[Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries)、[Wiktionary to Yomitan](https://github.com/yomidevs/wiktionary-to-yomitan) 和 [FreeMdict](https://forum.freemdict.com)。Yomitan 的安装与用法见[官方文档](https://yomitan.wiki/)。
 
-**一次下载全部**：本指南作者转换与修订的词典（英语释义、搭配、近义词、语法、词频分级、英和，以及部分日语语法与专题词典）均收录在 [Google Drive 合集](https://drive.google.com/drive/folders/1ucvvalYgDn5AegyNVA6SxmdQCInIAYF9)，按用途分好文件夹，支持整夹一键打包下载。每个 zip 包均内置 GitHub 更新地址，导入后在 Yomitan 词典列表中点击「Check for updates」（Fushi 中为「检查更新」）即可直接从 GitHub 获取新版，无需再返回网盘查找。
+**一次下载全部**：本指南作者转换与修订的词典（英语释义、搭配、近义词、语法、词频分级、英和、离线发音库，以及日语国语辞典、类语搭配与语法）均收录在 [Google Drive 合集](https://drive.google.com/drive/folders/1ucvvalYgDn5AegyNVA6SxmdQCInIAYF9)，按用途分好文件夹，支持整夹一键打包下载。每个 zip 包均内置 GitHub 更新地址，导入后在 Yomitan 词典列表中点击「Check for updates」（Fushi 中为「检查更新」）即可直接从 GitHub 获取新版，无需再返回网盘查找。
 
 ---
 
@@ -222,6 +222,7 @@
 - **第二本双解怎么选**：偏好完整句式释义、CEFR 等级与句型提示选柯林斯高阶英汉双解；看重丰富例句与搭配、词源专栏选 OALD10；偏美式表达则可再加韦氏高阶英汉双解。
 - **写作与辨析**：Oxford Collocations Dictionary 查搭配，Oxford Learner's Thesaurus 辨近义词，语法与易错用法查 Practical English Usage。
 - **短语与兜底**：常查短语动词可加装牛津短语动词词典（下表）；学习型词典查不到的生僻词或习语，用韦氏完整版（Merriam-Webster Unabridged，偏美式）或 Collins English Dictionary（偏英式）兜底。韦氏大学词典目前仅有 MDX 版，见下表。
+- **离线发音**：需要本地真人英美音可导入下方[英语离线发音库](#英语离线发音库)（约 29.5 万词，英美音分开标注）。
 - **设置建议**：英语短语通常较长，建议将扫描长度（Scan length）从默认的 16 调大至 32。
 
 ### 英英 / 英汉 / 其他来源
@@ -246,6 +247,12 @@
 | ejdict | 英和 | 轻量开源英和词典 | 社区转换 |
 | Apple EN-JA / EN-PT / EN-RU | 双语 | 从 Apple Dictionary 转换，英日、英葡、英俄方向按文件名区分 | Discord / [Proton](https://drive.proton.me/urls/XZRWCKDM54#Bnq28tvMixEm) / 社区转换 |
 | 其他英语词频 | 词频 | COCA、CC100、Leipzig 等英语语料的词频 | Umbrella（[FLT](https://drive.google.com/file/d/1hpeA4Q-XKC6gcr_ovtMTlLn4ZjMbWVj3/view)、[yzk](https://drive.google.com/file/d/1ZStlY35mi3hq9yd-iS2WFLeXGbRo5A8W/view)） / [Proton](https://drive.proton.me/urls/X00PZRWG0R#O4eczudoY4Rn)（OpenSubtitles） / [Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries) / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) |
+
+### 英语离线发音库
+
+| 文件 | 格式与体量 | 说明 | 获取 |
+|---|---|---|---|
+| `english_audio_us_uk.db` | Local Audio Server（`android.db`） / 约 7.3 GB | 离线真人英语发音库，收录约 29.5 万词（约 91 万条发音记录），英音与美音分开标注；来源涵盖 OALD10（英 / 美）、Cambridge EPD18（英 / 美）、Longman LPD3（英 / 美）、Merriam-Webster（英 / 美）、Collins（CED24 英音 + COBUILD 美音）与 Vocabulary.com（美音）。已逐条解码核查，清除静音、空白及混入的整段例句录音，并修正粘连与带编号词头。**Fushi** 可在本地音频数据库设置中直接添加（支持引用原文件不复制）；**Yomitan** 可配合 [Local Audio Server](https://github.com/yomidevs/local-audio-yomichan) 使用 | [Google Drive 直达](https://drive.google.com/file/d/1ce4A_6ptl6CPtroMyIPQilYPEg7OTzVd/view) / [发音目录](https://drive.google.com/drive/folders/1eXPkZFwRDtElBgna1v6POX0hUw4Q6_P-)（[构建与清理脚本](https://github.com/W1ght/english-yomitan/tree/main/scripts)） |
 
 ### 英和 / 物书堂
 
