@@ -4,7 +4,7 @@
 
 内容主要整理自 [MarvNC](https://github.com/MarvNC/yomitan-dictionaries)、[Shoui](https://learnjapanese.moe/resources/#dictionaries)、[Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries)、[Wiktionary to Yomitan](https://github.com/yomidevs/wiktionary-to-yomitan) 和 [FreeMdict](https://forum.freemdict.com)。Yomitan 的安装与用法见[官方文档](https://yomitan.wiki/)。
 
-**一次下载全部**：本指南作者转换与修订的词典（英语释义、搭配、近义词、语法、词频分级、英和、离线发音库，以及日语国语辞典、类语搭配与语法）均收录在 [Google Drive 合集](https://drive.google.com/drive/folders/1ucvvalYgDn5AegyNVA6SxmdQCInIAYF9)，按用途分好文件夹，支持整夹一键打包下载。每个 zip 包均内置 GitHub 更新地址，导入后在 Yomitan 词典列表中点击「Check for updates」（Fushi 中为「检查更新」）即可直接从 GitHub 获取新版，无需再返回网盘查找。
+**一次下载全部**：本指南作者转换与修订的词典（英语释义、搭配、近义词、语法、词频分级、英和、离线发音库，以及日语国语辞典、类语搭配、语法与离线发音库）均收录在 [Google Drive 合集](https://drive.google.com/drive/folders/1ucvvalYgDn5AegyNVA6SxmdQCInIAYF9)，按用途分好文件夹，支持整夹一键打包下载。每个 zip 包均内置 GitHub 更新地址，导入后在 Yomitan 词典列表中点击「Check for updates」（Fushi 中为「检查更新」）即可直接从 GitHub 获取新版，无需再返回网盘查找。
 
 ---
 
@@ -29,6 +29,7 @@
 | 辨析 | 使い方の分かる 類語例解辞典、漢検漢字辞典 第二版 |
 | 汉字 | KANJIDIC English、JPDB Kanji |
 | 声调 | NHK 2016 |
+| 发音 | [日语离线发音库](#日语离线发音库)（约 33.8 万词，含 NHK 2016、新明解、大辞泉、Forvo 等） |
 
 ### 日中（JP-ZH）
 
@@ -146,6 +147,12 @@
 | Wadoku Pitch | 从 Wadoku 提取的声调资料 | Discord |
 | Kansai Pitch | 关西方言的声调资料 | Discord / MediaFire |
 | NHK 1998 | 旧版 NHK 声调辞典，社区一般建议优先使用 2016 版 | [Shoui](https://drive.google.com/file/d/1Bb0VErUBUShrCnWiP6QtYT9g1lGZjcM6/view) |
+
+### 日语离线发音库
+
+| 文件 | 格式与体量 | 说明 | 获取 |
+|---|---|---|---|
+| `japanese_audio.db` | Local Audio Server（`android.db`） / 约 5.8 GB | 离线真人日语发音库，收录约 33.8 万词（约 87.7 万条发音记录），来源涵盖 NHK 2016、新明解第 8 版、大辞泉、JapanesePod101、Forvo（精选母语者与扩展）、旺文社全訳古語辞典 第五版（`ozk5`）与 TAAS（含 Core6k）。**Fushi** 可在本地音频数据库设置中直接添加（支持引用原文件不复制）；**Yomitan** 可配合 [Local Audio Server](https://github.com/yomidevs/local-audio-yomichan) 使用 | [Google Drive 直达](https://drive.google.com/file/d/1hK98KE2txstnnjlfQanChkofxr4kt9rm/view) / [发音目录](https://drive.google.com/drive/folders/1ddB9Ab01CQhcEEc0HPn-xxRbneZqj5L0) |
 
 ### 日语词频
 
