@@ -22,7 +22,7 @@ Yomitan / Fushi 词典合集。zip 不用解压，直接在 Yomitan 设置 → D
   日中：Crown 日中辞典
   文法：日本語文法辞典（基本編 / 上級編）、日本語文型辞典，以及 bees 文法合集、NINJAL 文型、Simoneta
   发音：日语/发音/japanese_audio.db（约 5.8 GB，见下）
-  大辞泉 / 大辞林 / 三省堂国語 / 小学館日中 等另见 Fushi 日语词典合集：
+  大辞泉 / 大辞林 / 広辞苑 / 明鏡 / 三省堂国語 / 小学館日中 / 明镜日汉双解 / 日本大百科全書 等另见 Fushi 日语词典合集（新版含 26 本 Yomitan 与 30 本 Fushi 适配 MDX）：
   https://drive.google.com/drive/folders/1gSWXNXX51SkRujbBm0yzFEyFL9LdMbdE
 
 离线发音库（Local Audio Server `android.db` 格式）：
