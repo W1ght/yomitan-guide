@@ -22,7 +22,7 @@
 | 词典 | 说明 | 获取 |
 |---|---|---|
 | Jitendex 中文版 | Jitendex 的非官方简体中文版，约 21 万词条，收录范围与原版一致；中文释义经模型翻译并校订，未经全量人工核验，存疑处可对照英文原版 | <https://github.com/greyindex/jitendex-yomitan-zh/releases/latest> |
-| wty-ja-zh | 来自中文维基词典的日语词条，开源免费；体量较小、覆盖有限 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/>（源语言 Japanese、目标语言 Chinese） |
+| wty-ja-zh | 来自中文维基词典的日语词条；体量较小、覆盖有限 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/>（源语言 Japanese、目标语言 Chinese） |
 | 日汉词典（未完成） | Shoui 词典库收录的日中词典；作者标注尚未完成，收词不全，仅作补充参考 | [Shoui](https://drive.google.com/file/d/1Y6A09_V9k1jbGE0TbTyYScUnzeCYIykW/view) |
 | [小学館 中日・日中辞典 第3版](https://www.monokakido.jp/ja/dictionaries/cj3/index.html) | 完备的日中、中日双向词典，正版仅在物书堂发售；日中方向见 Fushi 合集 `13 日汉翻译与双解`（新版为 MDX 格式，适合 Fushi 等支持 MDX 的工具），中日方向为社区转换版（`[ZH-JA] 小学館中日辞典 第3版`） | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/cj3/index.html) / [Fushi 合集](https://drive.google.com/drive/folders/1gSWXNXX51SkRujbBm0yzFEyFL9LdMbdE)（日中 MDX） / [MarvNC](https://drive.google.com/file/d/1tDR41hISXA3xQktN1hyONchESc0GXc3_/view)（中日） |
 | 明镜日汉双解辞典 | 日汉双解词典（Yomitan 格式，约 13 MB）；同一义项先给日文定义再接中文释义和双语例句，Yomitan 与 Fushi 均可直接导入 | [Fushi 合集](https://drive.google.com/drive/folders/1gSWXNXX51SkRujbBm0yzFEyFL9LdMbdE)（`13 日汉翻译与双解`） |
@@ -36,7 +36,7 @@
 |---|---|---|
 | MarvNC Starter Pack | MarvNC 打包的日英词典合集，共 18 本，含释义、语法、词频等，文件名带序号，按顺序导入即可 | [Google Drive](https://drive.google.com/drive/folders/16frMMOiqCtO-1cscRdjxuO5gUn_GmqVe) |
 | Jitendex | 日英词典；基于 JMdict 及其他开放数据构建，排版和格式优于普通 JMdict | <https://jitendex.org> |
-| JMdict English | 经典开源日英词典；Jitendex 的基础数据即来自本词典 | <https://github.com/yomidevs/jmdict-yomitan/releases/latest> |
+| JMdict English | 经典日英词典；Jitendex 的基础数据即来自本词典 | <https://github.com/yomidevs/jmdict-yomitan/releases/latest> |
 | JMdict English with examples | JMdict English 附 Tatoeba 例句的版本 | <https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_english_with_examples.zip> |
 | JMdict English without proper names | 去除专有名词的 JMdict English 版本，与 JMnedict 同用时可减少专名重复 | <https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_english_without_proper_names.zip> |
 | JMdict Forms / JMdict Surface Forms | 仅包含词形变体与写法参考，不含释义；Shoui 库中的版本名为 `JMdict Surface Forms (NEW 漢字使い参考)` | <https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_forms.zip> / [Shoui](https://drive.google.com/file/d/1YGeV7Vc2zLmug7NRfhX0KDgWBMIqsV4g/view) |
@@ -204,23 +204,7 @@
 
 ## 英语
 
-### 开源词典包
-
-[English Yomitan 词典包](https://github.com/W1ght/english-yomitan)：开源英语词典包，含英汉 / 英英释义、词频、分级与 IPA，Yomitan 和 Fushi 都能直接导入；在 [Releases](https://github.com/W1ght/english-yomitan/releases/latest) 下载 zip，无需解压。本节中 W1ght 制作与修订的词典，也可以从 [Google Drive 合集](https://drive.google.com/drive/folders/1ucvvalYgDn5AegyNVA6SxmdQCInIAYF9) 一次性打包下载。
-
-| 文件 | 类型 | 说明 |
-|---|---|---|
-| `ecdict-en-zh.zip` | 英汉 | ECDICT 简明英汉，约 78 万条；含音标、分词性中文释义与词形变化，并将柯林斯星级、牛津 3000 与考试范围整理为标签 |
-| `wty-en-zh-cleaned.zip` / `wty-en-en-cleaned.zip` | 英汉 / 英英 | 维基词典清理版，剔除了 running → rin、better → bettor 这类噪声跳转，仅保留常规屈折变化 |
-| `freq-wordfreq.zip` | 词频 | 多源合成的综合常用度词频 |
-| `freq-opensubtitles2018.zip` / `freq-subtlexuk.zip` / `freq-subtlexus.zip` | 词频 | 影视字幕口语词频（综合 / 英式 / 美式） |
-| `freq-bnc.zip` / `freq-google-books.zip` / `freq-google-web.zip` / `freq-brown.zip` | 词频 | 书面与网页语料词频；其中 Ken 修订版清理了 Excel 日期错误、残片与噪声词 |
-| `freq-phrases.zip` | 短语词频 | 8.7 万个习语、固定搭配、短语动词在 Google 图书中的频率 |
-| `level-exam.zip` | 分级 | 中考、高考、四六级、考研、雅思、托福、GRE 词表标签 |
-| `level-ngsl.zip` | 分级 | NGSL 核心词及 NAWL、TSL、BSL 词表 |
-| `ipa-en.zip` | 读音 | 英音 / 美音 IPA，英美发音不同时会同时列出 |
-
-### 英英 / 英汉 / 其他来源
+### 释义 / 用法 / 词频 / 分级
 
 | 词典 | 类型 | 说明 | 获取 |
 |---|---|---|---|
@@ -238,10 +222,19 @@
 | Practical English Usage（第 4 版） | 语法 / 用法 | Michael Swan 的语法与易错用法参考书。按书后索引查词，`since`、`used to`、`each` 直接跳到对应小节，带小节标题和返回主题的链接。从物书堂 App 数据重新转换，约 2 MB | W1ght（[下载](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/practical-english-usage-4.zip)） |
 | LDOCE5++ / OALD10 等修订版 | 英汉 / 英英 / 英和 / 分级 | 上方 LDOCE5++、OALD10（双解 / 沉浸版）以及 ライトハウス英和第 7 版、研究社新英和大辞典第 6 版的 Fushi 修订版：补全词形还原规则（`abandoned`、`took off` 等变形可还原到词头）、修复损坏词头、清理残留 HTML；另附 OALD 分级（Oxford 3000/5000、CEFR、OPAL）与 COCA 6 万词词频 | W1ght（[Releases](https://github.com/W1ght/english-yomitan-commercial/releases/latest)；文件说明见 [README](https://github.com/W1ght/english-yomitan-commercial)） |
 | Umbrella 英英合集 | 英英 / 词频 | Macmillan、New Oxford American、Cambridge、Longman、Wordset 等英英词典及 FLT 词频 | [Umbrella](https://drive.google.com/drive/folders/1APj14ap2yMv0WZvSCEGJq9jfMUpZy6Ao) |
-| Kaikki / Wiktionary English | 英英 / 英汉 | wty 原版，覆盖词形、词源、派生词和多个义项；噪声跳转较多，上方开源词典包内有清理版 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
-| ejdict | 英和 | 轻量开源英和词典 | 社区转换 |
+| ECDICT | 英汉 | 简明英汉词典，约 78 万条；含音标、分词性中文释义与词形变化，并将柯林斯星级、牛津 3000 与考试范围整理为标签 | W1ght（[下载](https://github.com/W1ght/english-yomitan/releases/latest/download/ecdict-en-zh.zip)） |
+| 维基词典清理版（wty-en-zh / wty-en-en） | 英汉 / 英英 | 收词广；剔除了 running → rin、better → bettor 这类噪声跳转，仅保留常规屈折变化；英英版收词最全，篇幅也较长 | W1ght（[英汉](https://github.com/W1ght/english-yomitan/releases/latest/download/wty-en-zh-cleaned.zip)、[英英](https://github.com/W1ght/english-yomitan/releases/latest/download/wty-en-en-cleaned.zip)） |
+| Kaikki / Wiktionary English | 英英 / 英汉 | wty 原版，覆盖词形、词源、派生词和多个义项；噪声跳转较多，清理版见上一行 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/> |
+| ejdict | 英和 | 轻量英和词典 | 社区转换 |
 | Apple EN-JA / EN-PT / EN-RU | 双语 | 从 Apple Dictionary 转换，英日、英葡、英俄方向按文件名区分 | Discord / [Proton](https://drive.proton.me/urls/XZRWCKDM54#Bnq28tvMixEm) / 社区转换 |
+| wordfreq | 词频 | 多源合成的综合常用度词频 | W1ght（[下载](https://github.com/W1ght/english-yomitan/releases/latest/download/freq-wordfreq.zip)） |
+| OpenSubtitles 2018 / SUBTLEX-UK / SUBTLEX-US | 词频 | 影视字幕口语词频（综合 / 英式 / 美式） | W1ght（[综合](https://github.com/W1ght/english-yomitan/releases/latest/download/freq-opensubtitles2018.zip)、[英式](https://github.com/W1ght/english-yomitan/releases/latest/download/freq-subtlexuk.zip)、[美式](https://github.com/W1ght/english-yomitan/releases/latest/download/freq-subtlexus.zip)） |
+| BNC / Google Books / Google Web / Brown | 词频 | 书面与网页语料词频；其中 Ken 修订版清理了 Excel 日期错误、残片与噪声词 | W1ght（[BNC](https://github.com/W1ght/english-yomitan/releases/latest/download/freq-bnc.zip)、[Google Books](https://github.com/W1ght/english-yomitan/releases/latest/download/freq-google-books.zip)、[Google Web](https://github.com/W1ght/english-yomitan/releases/latest/download/freq-google-web.zip)、[Brown](https://github.com/W1ght/english-yomitan/releases/latest/download/freq-brown.zip)） |
+| 短语词频（freq-phrases） | 短语词频 | 8.7 万个习语、固定搭配、短语动词在 Google 图书中的频率 | W1ght（[下载](https://github.com/W1ght/english-yomitan/releases/latest/download/freq-phrases.zip)） |
 | 其他英语词频 | 词频 | COCA、CC100、Leipzig 等英语语料的词频 | Umbrella（[FLT](https://drive.google.com/file/d/1hpeA4Q-XKC6gcr_ovtMTlLn4ZjMbWVj3/view)、[yzk](https://drive.google.com/file/d/1ZStlY35mi3hq9yd-iS2WFLeXGbRo5A8W/view)） / [Proton](https://drive.proton.me/urls/X00PZRWG0R#O4eczudoY4Rn)（OpenSubtitles） / [Kuuuube](https://github.com/Kuuuube/yomitan-dictionaries) / [wty](https://yomidevs.github.io/wiktionary-to-yomitan/download/) |
+| 考试分级（level-exam） | 分级 | 中考、高考、四六级、考研、雅思、托福、GRE 词表标签 | W1ght（[下载](https://github.com/W1ght/english-yomitan/releases/latest/download/level-exam.zip)） |
+| NGSL 分级（level-ngsl） | 分级 | NGSL 核心词及 NAWL、TSL、BSL 词表 | W1ght（[下载](https://github.com/W1ght/english-yomitan/releases/latest/download/level-ngsl.zip)） |
+| 英语 IPA（ipa-en） | 读音 | 英音 / 美音 IPA，英美发音不同时会同时列出 | W1ght（[下载](https://github.com/W1ght/english-yomitan/releases/latest/download/ipa-en.zip)） |
 
 ### 英语离线发音库
 
@@ -295,7 +288,7 @@
 | 词典 | 说明 | 获取 |
 |---|---|---|
 | KRDICT 韩中（KO-ZH KRDICT） | 韩国国立国语院《한국어기초사전》（韩国语学习词典）的简体中文版，55,135 个词头，中文释义由国立国语院官方提供；分带例句和不带例句（`no examples`）两个包。v2（2026-12-03）新增的「名词 + 助词缩约」还原需等 Yomitan 后续版本才生效 | [Lyroxide](https://github.com/Lyroxide/yomitan-ko-dic/releases/latest)（文件名 `KO-ZH.KRDICT`） |
-| kty-ko-zh | 来自中文维基词典的韩语词条，开源免费；体量较小、覆盖有限 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/>（源语言 Korean、目标语言 Chinese） |
+| kty-ko-zh | 来自中文维基词典的韩语词条；体量较小、覆盖有限 | <https://yomidevs.github.io/wiktionary-to-yomitan/download/>（源语言 Korean、目标语言 Chinese） |
 
 ### 其他韩语词典
 
