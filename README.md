@@ -61,7 +61,6 @@
 | Babylon Japanese-English | 收录的组合词变体较多，可作补充查词，但排版格式可能不如 Jitendex | <https://github.com/peldas/yomitan-dicts> |
 | Onomatoproject | 日英拟声词与拟态词专题资料 | [MarvNC](https://drive.google.com/file/d/15bI1-H4tnFXaAbi0mz_CE7dYjKRoSkej/view) / [Shoui](https://drive.google.com/file/d/1HSVGisU697vsXUxdaLJ_UP_IRJB8BUJZ/view) |
 | プログレッシブ和英中辞典 | 中型日英词典，社区版本多由 Kotobank、MDX 或 LogoVista 来源转换而来 | Discord / [FreeMdict](https://forum.freemdict.com) |
-| [言ノ果テ（kotonohate）日英版](https://github.com/friedrich-de/kotonohate) | 2026 年 12 月新发布的学习者词典，约 34.7 万词条，含人名、地名、作品名与谚语；每条用一段英文短文讲清核心含义、语感、常见误用与文化背景，适合配合 Jitendex 补充理解。不逐项列义项，也没有词性标注与声调，不宜单独作主力；项目未说明编写方式与资料来源，从规模和文风看疑似由模型生成，存疑处请对照传统词典。支持检查更新，另有 MDX、Kindle、Kobo、KOReader 版 | <https://github.com/friedrich-de/kotonohate/releases/latest/download/terms-en.zip> |
 
 ### 日语多语言 / 专名 / 汉字
 
@@ -92,7 +91,6 @@
 | [三省堂 現代新国語辞典 第七版](https://www.monokakido.jp/ja/dictionaries/gskok7/index.html) | 小型国语词典，紧贴高中教材，适合高中学习场景；uchagikun 补充库中亦有收录 | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/gskok7/index.html) / [uchagikun](https://drive.google.com/file/d/1K6HB4kDg6ws8Qf1LY7QDnCHlm_g91eF6/view) / [本指南物书堂版](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/gendai-shin-kokugo-7.zip) |
 | [精選版 日本国語大辞典](https://www.monokakido.jp/ja/dictionaries/nds/index.html) | 大型国语词典，收录约 30 万词条、约 30 万用例，重视文献实例与语史；Fushi 合集收录的为更完整的第 2 版全本（Yomitan，约 777 MB） | [物书堂官网](https://www.monokakido.jp/ja/dictionaries/nds/index.html) / [MarvNC](https://drive.google.com/file/d/12d4nzMQ4pIEFpU3mFuCovej-T6m8m1do/view) / [FreeMdict](https://forum.freemdict.com) / Shoui（[精選版](https://drive.google.com/file/d/1rGlPAy1p-lT-nmTNUuFL1qWy0QlNU5r_/view)、[第 2 版](https://drive.google.com/file/d/1LL971HvaLvnjSyfVGsUKAo1LCEUcyfaU/view)） / [本指南物书堂版](https://github.com/W1ght/monokakido-yomitan/releases/latest/download/nihon-kokugo-daijiten-seisen.zip) / [Fushi 合集](https://drive.google.com/drive/folders/1gSWXNXX51SkRujbBm0yzFEyFL9LdMbdE)（第 2 版全本） |
 | 実用日本語表現辞典 | 收录网络用语、新词与惯用表达，适合查阅现代日常及网络词汇，强烈推荐 | [MarvNC](https://drive.google.com/file/d/13BH7EG-8iuUfbRwS6M6L9fV7uDykgMsL/view) / Shoui（[标准版](https://drive.google.com/file/d/1vsko6-vDDMDC2zp_BD0o99SHc0WoOR5U/view)、[Extended](https://drive.google.com/file/d/1Szy4XWC6KEa2w7rVyjuJqxXuOfEnsjpr/view)） |
-| [言ノ果テ（kotonohate）日日版](https://github.com/friedrich-de/kotonohate) | 与日英版词条相同，释义改为简短的日文（平均约 50 字），比传统国语词典好读，适合向单语词典过渡；局限与日英版相同（见上方「日英（JP-EN）」） | <https://github.com/friedrich-de/kotonohate/releases/latest/download/terms-ja.zip> |
 | Pixiv / PixivLight | 收录同人、网络流行语与百科词条；PixivLight 为更轻量的精简版 | <https://github.com/MarvNC/pixiv-yomitan/releases> / [MarvNC](https://drive.google.com/file/d/19a6ito4wBVeSzsjHhrcLkVhxNG-T545_/view)（PixivLight） / Shoui（[Pixiv](https://drive.google.com/file/d/1racVrOpG87gYAztFiKOOaYSe9mldF2oX/view)、[PixivLight](https://drive.google.com/file/d/1JxV-_VWphxapk7DPFgn52H--PYfaMS06/view)） |
 | niconico-pixiv Terms | 收录 niconico 与 Pixiv 平台相关的专题词条，可作网络用语词典的补充 | [MarvNC](https://github.com/MarvNC/yomichan-dictionaries/raw/master/dl/%5BOther%5D%20Nico-Pixiv.zip) |
 | 小学館 日本大百科全書（ニッポニカ） | 小学館综合百科全书（Yomitan，含插图），适合查阅日本文学作品、历史人物、自然现象与文化背景 | [Fushi 合集](https://drive.google.com/drive/folders/1gSWXNXX51SkRujbBm0yzFEyFL9LdMbdE)（`07 百科与网络文化`） |
@@ -203,7 +201,6 @@
 |---|---|---|
 | KANJIDIC | EDRDG 发布的汉字信息，多语言版本见 jmdict-yomitan | <https://github.com/yomidevs/jmdict-yomitan> |
 | Wiktionary Kanji | 日语维基词典的汉字资料：音读类别、字源、异体字等 | [MarvNC](https://drive.google.com/file/d/13YIWCwRux6Cr_OXegF-l1rDhu4MgQ95B/view) / [Shoui](https://drive.google.com/file/d/1pSl3Hxa-K0Lg_usHiutvHxikalWzT3oZ/view) |
-| [言ノ果テ（kotonohate）汉字版](https://github.com/friedrich-de/kotonohate) | 收录 13,607 字，以短文说明字义与代表词，附音训、笔画数、汉检级别与易混字；分英文、日文释义两版，局限同上方日英版 | [英文版](https://github.com/friedrich-de/kotonohate/releases/latest/download/kanji-en.zip) / [日文版](https://github.com/friedrich-de/kotonohate/releases/latest/download/kanji-ja.zip) |
 | JPDB Kanji | 常见词例、字形分解、汉检级别、旧字体与新字体等 | [MarvNC](https://drive.google.com/file/d/13ae1CfPd28t6L5dhbafhRsGYuvmtw8vE/view) / [Shoui](https://drive.google.com/file/d/1B28KizH99U-1mOP1FAYP6fUbq0mPs81a/view) |
 | TheKanjiMap | 部首、字形分解、包含关系、音符提示；MarvNC 的 README 评价其分解比 JPDB 更准确 | [MarvNC](https://drive.google.com/file/d/13VjJGb4O5XEdSEtTaG4VGiE1cr78rACV/view) |
 | Kanji Jitenon Online | Kanji Jitenon 在线汉字资料的转换版 | [MarvNC](https://drive.google.com/file/d/13hdW7Bno6Ahn-_7xiwmsK_LDB7KO-dC8/view) |
