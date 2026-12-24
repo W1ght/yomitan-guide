@@ -34,7 +34,7 @@ Yomitan / Fushi 词典合集。zip 不用解压，直接在 Yomitan 设置 → D
     来源：NHK 2016、新明解 第八版、大辞泉、JapanesePod101、Forvo（精选母语者与扩展）、旺文社全訳古語辞典 第五版（ozk5）、TAAS（含 Core6k）。
 
 源码与发布页：
-  https://github.com/W1ght/english-yomitan               开源英语包（词频、分级、IPA、ECDICT、维基词典）
+  https://github.com/W1ght/english-yomitan               英语词典包（词频、分级、IPA、ECDICT、维基词典）
   https://github.com/W1ght/english-yomitan-commercial    LDOCE5++ / OALD10 / 英和 修订版
   https://github.com/W1ght/monokakido-yomitan            物书堂词典（英语 5 本 + 日语 11 本）
   https://github.com/W1ght/mw-unabridged-yomitan         韦氏完整版
