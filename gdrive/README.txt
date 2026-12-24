@@ -6,14 +6,15 @@ Yomitan / Fushi 词典合集。zip 不用解压，直接在 Yomitan 设置 → D
 每本词典都带 GitHub 更新地址：导入后在 Yomitan 的词典列表里点「Check for updates」（Fushi：检查更新），
 有新版会直接从 GitHub 下载，不用再回这里找。
 
-选哪几本、怎么搭配：Yomitan 词典指南
+各词典的来源与特性：Yomitan 词典指南
   https://w1ght.github.io/yomitan-guide/
 
-英语推荐起步：
-  释义：LDOCE5++（ldoce5pp）→ 柯林斯高阶英汉双解（cobuild-advanced-en-zh）→ OALD10 → ECDICT / wty-en-zh
-  短语兜底：牛津短语动词 + 韦氏完整版 / Collins English Dictionary
-  写作：Oxford Collocations（搭配）、Oxford Learner's Thesaurus（近义词）、Practical English Usage（语法）
-  词频：wordfreq + OpenSubtitles2018 + 考试分级
+英语（英语/ 下按用途分文件夹）：
+  释义：LDOCE5++（ldoce5pp）、柯林斯高阶英汉双解（cobuild-advanced-en-zh）、OALD10、ECDICT、wty-en-zh
+  短语动词：牛津短语动词词典
+  大词典：韦氏完整版、Collins English Dictionary
+  搭配·近义·语法：Oxford Collocations（搭配）、Oxford Learner's Thesaurus（近义词）、Practical English Usage（语法）
+  词频·分级：wordfreq、OpenSubtitles2018、考试分级等
   发音：英语/发音/english_audio_us_uk.db（约 7.3 GB，见下）
 
 日语（物书堂版，日语/ 下按用途分文件夹）：
